@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto'
 
 function fingerprint(item) {
   if (!item.file || !item.message || !item.app || !item.line) return null
+  if (item.file === '.github' || item.message.length >= 500 || /exit code \d+\.?$/i.test(item.message)) return null
   const fields = [item.app, item.name, item.file, item.line, item.message]
   return createHash('sha256').update(JSON.stringify(fields)).digest('hex')
 }
@@ -46,7 +47,7 @@ export function report(data) {
     '## Investigate first', '']
   for (const f of data.findings) {
     const reason = f.baseCheck ? '[Also on base](' + f.baseCheck + ')' : 'No confirmed base match'
-    lines.push('- ' + reason + ' · ' + plain(f.name) + ' · ' + plain(f.file ?? 'no annotation') +
+    lines.push('- ' + reason + ' · ' + plain(f.name) + ' · ' + plain(f.file ?? 'no annotation') + (f.line ? ':' + f.line : '') +
       ' ' + f.affected.map(p => '[#' + p.number + '](' + p.check + ')').join(', '))
   }
   lines.push('', '## Coverage', '', 'Only GitHub check runs on the pinned commits are included.', '')
