@@ -1,47 +1,30 @@
-# Night Shift: Tech Debt Crew
+﻿# Night Shift · Shared CI failures
 
-Built for the WeMakeDevs Night Shift hackathon (Dec 17-23, 2026) with Tirion (Sonar) and Omega (Future AGI).
-
-Overnight, two Omega agents clear safe SonarQube issues in a target repo:
-
-1. **Triager** reads open SonarQube Cloud issues and picks the low-risk ones.
-2. **Fixer** hands each issue to Tirion (`tirion --prompt`) on its own branch, opens a PR, and waits for the SonarQube quality gate. A PR is only marked ready when the gate passes.
-
-Progress is saved to `.state/` after every step, so a restarted process resumes from its last saved step. Every step is written to a timestamped log in `runs/`.
-
-## Setup
-
-Requires Node.js 22.18 or later.
-
-```sh
-npm install
-cp .env.example .env   # then fill in the values
-```
-
-Tools used (install separately):
-
-- Tirion: https://www.tirioncode.com/docs/
-- Omega CLI (optional): `npm i -g @future-agi/omega`, then `omega setup`
-- SonarQube Cloud project for this repo: https://www.sonarsource.com/products/sonarqube/cloud/signup-free/
-
-Only `@future-agi/omega-*` packages are used. Never install anything from the `@omega` scope.
+Find pull requests blocked by the same failing check on their target branch. The morning review links reviewers to the original checks so they can investigate one possible upstream defect before assigning duplicate work.
 
 ## Run
 
-```sh
-npm start        # run once
-npm run tick     # run when due (call from cron / Task Scheduler)
-npm test
-```
+Install Node.js 22.18 or newer and the GitHub CLI. Authenticate gh with read access to the target repository, checks and Actions logs. From the repository root run the following commands.
 
-## Pull-the-plug test
+~~~sh
+npm ci
+npm start
+~~~
 
-Kill the process mid-fix, then start it again. It continues from the last saved step and does not redo finished issues. Logs are in `runs/`.
+The default target is future-agi/omega. To choose a repository, copy .env.example to .env and set TARGET_REPO to owner/repository. Run one process per checkout. Use npm run watch for approximately six hours of collection with fifteen minutes between cycles.
 
-## Status
+## Reading the results
 
-Scaffold only. Agents are built with Tirion during the hackathon.
+Open runs/morning.md. Each group links to a failing base check and one or more PR checks. Match candidates share the base commit, check application, check name, file, line and diagnostic. Generic exits are excluded from matching. The docs-outputs adapter also reads Markdown output mismatches from accessible GitHub Actions logs. A match needs reproduction before assigning a cause.
 
-## License
+The workflow samples ten recently updated open PRs, up to 100 check runs per commit, five failed jobs per commit and 30 annotations per job. It excludes changed or closed PRs at review time. Missing annotations, unavailable logs and checks on synthetic merge commits can hide failures. This is a read-only collector. It does not execute contributor code.
 
-MIT
+## Resume
+
+Restart npm start from the same checkout after interruption. Omega checkpoints and per-PR results live under .state/ by repository. The active batch loads completed records from disk. Interrupted reads may repeat. The runner can warn about a missing tool journal. It performs no remote writes. Inspect runs/collection.jsonl for timestamps, pinned commits, progress and resume events. A new watch invocation starts a new time window.
+
+## Competition status
+
+Codex assisted with research and implemented this collection workflow. It uses Omega tool steps. The planned Tirion-built AI agents, repair verification and qualifying unattended agent run remain outstanding. Collection logs alone do not demonstrate those requirements.
+
+[Proposal](research/PROPOSAL.md) · [Event](https://www.wemakedevs.org/hackathons/nightshift) · [SonarQube Cloud](https://sonarcloud.io/dashboard?id=iamrudhresh_nightshift) · [MIT license](LICENSE)
