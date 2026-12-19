@@ -1,0 +1,22 @@
+{
+  "name": "nightshift-tech-debt-crew",
+  "version": "1.0.0",
+  "description": "Overnight agent crew: Omega agents triage SonarQube issues and hand fixes to Tirion.",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "tick": "node src/index.mjs tick",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.5.0",
+    "@future-agi/omega-memory": "^1.5.0",
+    "@future-agi/omega-sdk": "^1.5.0"
+  },
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
