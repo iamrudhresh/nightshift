@@ -19,11 +19,29 @@ export function repoPath(repo) {
 
 export async function discover(repo, limit = 10) {
   const root = repoPath(repo)
-  const pulls = await api(root + '/pulls?state=open&sort=updated&per_page=' + limit)
+  const pulls = await api(root + '/pulls?state=open&sort=updated&direction=desc&per_page=' + limit)
   return pulls.map(({ number, base, head, html_url }) => ({
     repo, number, base: base.sha, head: head.sha, url: html_url,
     external: head.repo?.full_name !== repo
   }))
+}
+
+async function documentationFailures(root, check) {
+  if (check.name !== 'docs-outputs' || check.app?.slug !== 'github-actions') return []
+  const job = /\/job\/(\d+)/.exec(check.html_url)?.[1]
+  if (!job) return []
+  const { stdout } = await run('gh', ['api', root + '/actions/jobs/' + job + '/logs'],
+    { timeout: 30000, maxBuffer: 8 * 1024 * 1024 })
+  const details = []
+  let path
+  for (const raw of stdout.split(/\r?\n/)) {
+    const line = raw.replace(/^\S+Z\s+/, '')
+    const header = /^([\w./-]+\.md)\s+\(\d+\)/.exec(line)
+    if (header) path = header[1]
+    const mismatch = /^L(\d+)\s+output-mismatch\s+(.+)/.exec(line)
+    if (path && mismatch) details.push({ path, start_line: Number(mismatch[1]), message: mismatch[2] })
+  }
+  return details
 }
 
 async function failures(root, sha) {
@@ -33,7 +51,8 @@ async function failures(root, sha) {
   for (const check of failed.slice(0, 5)) {
     const annotations = check.output.annotations_count
       ? await api(root + '/check-runs/' + check.id + '/annotations?per_page=30') : []
-    const errors = annotations.filter(a => a.annotation_level === 'failure')
+    const details = await documentationFailures(root, check).catch(() => [])
+    const errors = details.length ? details : annotations.filter(a => a.annotation_level === 'failure')
     for (const error of errors.length ? errors : [null]) {
       evidence.push({
         app: check.app?.slug, name: check.name, check: check.html_url,

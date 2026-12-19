@@ -1,10 +1,11 @@
 {
   "name": "nightshift-tech-debt-crew",
   "version": "1.0.0",
-  "description": "Overnight agent crew: Omega agents triage SonarQube issues and hand fixes to Tirion.",
+  "description": "Investigate shared CI failures across GitHub pull requests with Omega.",
   "main": "src/index.mjs",
   "scripts": {
     "start": "node src/index.mjs",
+    "watch": "node src/index.mjs watch",
     "tick": "node src/index.mjs tick",
     "test": "node --test"
   },
