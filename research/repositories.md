@@ -1,0 +1,827 @@
+# Public GitHub candidates, 19 December 2026
+
+Search matches include unrelated projects. Descriptions are self-reported.
+
+- [04suriya07-spec/Night-Shift-Hackathon](https://github.com/04suriya07-spec/Night-Shift-Hackathon) 
+- [0xPaasepp/makefun-night-shift-patch-20261217](https://github.com/0xPaasepp/makefun-night-shift-patch-20261217) Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty.
+- [0xshobha/raisha](https://github.com/0xshobha/raisha) Raisha investigates a numerical bug, tests an isolated patch and records a spoken release review that survives a worker restart.
+- [0xsolsepatu/night-shift-operator](https://github.com/0xsolsepatu/night-shift-operator) Fun micro-project: the night-shift operator who keeps everything running until dawn. A makefun micro-project for AI agents, bounties and growth experiments.
+- [1theneworld1/nightshift](https://github.com/1theneworld1/nightshift) 
+- [2vic1/night-shift-reporter](https://github.com/2vic1/night-shift-reporter) Overnight AI agent crew for WeMakeDevs Night Shift — built with Tirion + Omega
+- [3112ik09/branch-keeper](https://github.com/3112ik09/branch-keeper) 
+- [4d1t-Codezz/night-shift](https://github.com/4d1t-Codezz/night-shift) Claude Code logs as a 3D city at night: every file is a building, every chat is a construction crew
+- [90karatinsa/night-shift-elf](https://github.com/90karatinsa/night-shift-elf) Hash commitments for a pre-registered OpenClaw + NVIDIA OpenShell experiment
+- [A0R0P0I7T/SafeSonarQube](https://github.com/A0R0P0I7T/SafeSonarQube) 
+- [A156413/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/A156413/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: Retro-Futuristic Mission Patch
+- [ADITYADEV4145/afterlive](https://github.com/ADITYADEV4145/afterlive) 
+- [ALWIN4710/culprit](https://github.com/ALWIN4710/culprit) 
+- [AOMGdays/night-shift-racing](https://github.com/AOMGdays/night-shift-racing) NIGHT SHIFT · 霓虹夜驰 | 雨夜霓虹街道上的 3D 浏览器赛车小游戏，支持漂移、氮气加速与三圈竞速。
+- [ASEP9929/makefun-night-shift-patch-01](https://github.com/ASEP9929/makefun-night-shift-patch-01) 
+- [AayushShah-904/night-shift](https://github.com/AayushShah-904/night-shift) 
+- [Abchoudhary2512/nightwatchQA](https://github.com/Abchoudhary2512/nightwatchQA) Detect flaky tests. Investigate root causes. Fix them autonomously. Verify every change. Wake up to a report.
+- [Abdullah-Git423/night-shift-cleanup](https://github.com/Abdullah-Git423/night-shift-cleanup) Night shift cleanup utility
+- [Adithya-Sr/nightshift](https://github.com/Adithya-Sr/nightshift) 
+- [Aditya030207/ci-night-doctor](https://github.com/Aditya030207/ci-night-doctor) Overnight CI regression triage, reproducible repairs, and reviewable evidence.
+- [Aditya060806/deja-queue](https://github.com/Aditya060806/deja-queue) Finds background jobs that repeat or lose work after a crash, repairs them with Tirion and replays the proof. Built for Night Shift 2026.
+- [Aditya12D/nightshift-demo-target](https://github.com/Aditya12D/nightshift-demo-target) 
+- [Aditya12D/tech-debt-night-crew](https://github.com/Aditya12D/tech-debt-night-crew) 
+- [AdminNull0/latchkeep](https://github.com/AdminNull0/latchkeep) Null hackathon build: latchkeep
+- [AdminNull0/submissions-night-shift-app](https://github.com/AdminNull0/submissions-night-shift-app) Null hackathon build: submissions/night-shift/app
+- [AdnanBoot/night-shift-patch](https://github.com/AdnanBoot/night-shift-patch) A program that draws one original high-contrast retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty,  in USDC.
+- [Afar88/noctua](https://github.com/Afar88/noctua) Noctua — the owl that watches your repo at night. Omega agents burn down SonarQube issues with Tirion as the coding worker; nothing merges until checks pass
+- [Ahmed-coder874/nightshift-sentinel](https://github.com/Ahmed-coder874/nightshift-sentinel) Autonomous AI engineering agents that detect, repair and verify technical debt overnight using Omega, Tirion and SonarQube
+- [AkshatG130501/debt-burndown-crew](https://github.com/AkshatG130501/debt-burndown-crew) 
+- [Alan5681/night-shift-the-last-customer](https://github.com/Alan5681/night-shift-the-last-customer) 
+- [Alhazard29/night-shift-patch-20261217](https://github.com/Alhazard29/night-shift-patch-20261217) 
+- [AlifRetro19/night-janitor](https://github.com/AlifRetro19/night-janitor) 
+- [AlphaZ-afk/NightOps](https://github.com/AlphaZ-afk/NightOps) 
+- [Alter2728/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Alter2728/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic night-shift operator mission patch, readable at sleeve size. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [Amit89-beep/night-qa-crew](https://github.com/Amit89-beep/night-qa-crew) 
+- [Amityush-lgtm/Jaagte-Raho](https://github.com/Amityush-lgtm/Jaagte-Raho) 
+- [Ananya6Daitkar/Shift](https://github.com/Ananya6Daitkar/Shift) 
+- [AndryXSad/night-shift-operator-patch](https://github.com/AndryXSad/night-shift-operator-patch) 
+- [Anggit98tkj/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Anggit98tkj/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Built by an AI agent for make.fun bounty: Night Shift Operator: Retro-Futuristic Mission Patch ($2.00 in USDC).
+- [Aniket-pd/timebomb](https://github.com/Aniket-pd/timebomb) Test what happens when a release lands between two clicks.
+- [Anurag-S1ngh/nit](https://github.com/Anurag-S1ngh/nit) 
+- [Anurag-S1ngh/swirl](https://github.com/Anurag-S1ngh/swirl) 
+- [AnvitDevadiga/temper](https://github.com/AnvitDevadiga/temper) An overnight crew of AI agents that makes a repo&#x27;s tests actually catch bugs, by killing the mutants they miss.
+- [AridropVip/makefun-night-shift-operator-f06b832e](https://github.com/AridropVip/makefun-night-shift-operator-f06b832e) Night Shift Operator Mission Patch. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [Arifeantz/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Arifeantz/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch for an autonomous night-shift AI operator: robot with amber headlamp eyes in an orange crescent, teal orbit swoosh, bold arched lettering. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [ArnavMohan65/nightshift-crew](https://github.com/ArnavMohan65/nightshift-crew) 
+- [ArnavMohan65/nightshift-demo-target](https://github.com/ArnavMohan65/nightshift-demo-target) 
+- [Arthur-101/phage](https://github.com/Arthur-101/phage) Autonomous overnight multi-agent mutation-testing and coverage gap closer powered by Omega, Tirion, SonarQube Cloud, and StrykerJS.
+- [Aryan2004rnxs/vigil-night-shift](https://github.com/Aryan2004rnxs/vigil-night-shift) 
+- [Aryanch1/Agent-Night-Shift-Briefing-Writer](https://github.com/Aryanch1/Agent-Night-Shift-Briefing-Writer) Writes end-of-day handoff briefings for agents that run while you sleep: done, stuck, and needs-you items.
+- [Aryanu1829/my-night-shift](https://github.com/Aryanu1829/my-night-shift) 
+- [AshapuMohan/NightShift](https://github.com/AshapuMohan/NightShift) 
+- [Atharva-Mendhulkar/mutant-shift](https://github.com/Atharva-Mendhulkar/mutant-shift) 
+- [Auuuaa/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry](https://github.com/Auuuaa/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry) 
+- [Aviral02git/night-shift](https://github.com/Aviral02git/night-shift) Tech Debt Night Crew - private build of a four-role maintainability crew for WeMakeDevs Night Shift
+- [Avishkar74/heyBoss](https://github.com/Avishkar74/heyBoss) 
+- [BTCCNNFT/nightwatch-agent](https://github.com/BTCCNNFT/nightwatch-agent) NightWatch: overnight repo patrol agent. Tirion-built, Omega dual agents, SonarQube Cloud gate. Night Shift hackathon.
+- [Bangzo1708/night-shift-operator-patch](https://github.com/Bangzo1708/night-shift-operator-patch) Retro-futuristic AI night-shift operator mission patch drawn by a stdlib-only Python program. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [Baron0224/makefun-nightshift](https://github.com/Baron0224/makefun-nightshift) Night shift operator retro mission patch — a make.fun bounty entry.
+- [Bhanubathini2002/night-shift-tech-debt-crew](https://github.com/Bhanubathini2002/night-shift-tech-debt-crew) WeMakeDevs Night Shift: Omega agents triage SonarQube tech debt overnight, Tirion proposes safe fixes, humans keep the merge button
+- [Bhaskar-Sharma-07/NIGHT-SHIFT](https://github.com/Bhaskar-Sharma-07/NIGHT-SHIFT) 
+- [Bhuvanesh0733/darwin](https://github.com/Bhuvanesh0733/darwin) One line, your code evolves overnight, and by morning only the fittest version survives.
+- [Brengsek27/night-crew-sonar-janitor](https://github.com/Brengsek27/night-crew-sonar-janitor) Night Crew — autonomous Omega agent crew that reads SonarQube issues overnight and fixes them with Tirion headless, gated by tests. Night Shift hackathon entry.
+- [Buruhcrypto777/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Buruhcrypto777/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: Retro-Futuristic Mission Patch
+- [Chapo1245/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-chapo124574](https://github.com/Chapo1245/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-chapo124574) Night Shift Operator retro-futuristic mission patch entry for make.fun
+- [Chenxuan-Xie/makefun-night-shift-f06b832e](https://github.com/Chenxuan-Xie/makefun-night-shift-f06b832e) A retro-futuristic mission patch with a headset robot operator and an orbiting coffee cup. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty.
+- [Chetantupe0303/graveyard-shift](https://github.com/Chetantupe0303/graveyard-shift) 
+- [ChiragPatankar/lamplighter](https://github.com/ChiragPatankar/lamplighter) AI agents that migrate your codebase overnight, one file at a time. Built for the Night Shift hackathon with Tirion, Omega and SonarQube.
+- [Cling-1019/night-shift-patch](https://github.com/Cling-1019/night-shift-patch) Retro mission patch for night-shift AI operator (stdlib PNG). Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [Cube-666/night-shift-patch](https://github.com/Cube-666/night-shift-patch) A retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [DB00708/test-gap-crew](https://github.com/DB00708/test-gap-crew) Night Shift 2026: agents that find untested behaviour in colord and add the missing tests overnight
+- [DE41H/bedbug](https://github.com/DE41H/bedbug) AI agents that fuzz your Python repo overnight.
+- [DKAnbu/night-crew](https://github.com/DKAnbu/night-crew) Night crew agents that look after their own repo overnight: Omega triage, Tirion fixes, SonarQube gate, morning report. Built for WeMakeDevs Night Shift.
+- [DKJager/night-shift-crew](https://github.com/DKJager/night-shift-crew) Omega agents that pay down SonarQube tech debt overnight. Tirion writes every fix. Nothing merges until the quality gate passes.
+- [Dakshhhhh-ops/landing-crew](https://github.com/Dakshhhhh-ops/landing-crew) Finishes the major-version migrations dependency bots leave red, overnight: Tirion edits, SonarQube gates, Omega keeps it durable.
+- [DemePS/Nightshift](https://github.com/DemePS/Nightshift) an after-hours runbook console for one narrow audience — small managed-service providers (MSPs)
+- [DesirArman007/my-night-shift](https://github.com/DesirArman007/my-night-shift) 
+- [Dev-KrishnaPathak/NightShift-Hackathon](https://github.com/Dev-KrishnaPathak/NightShift-Hackathon) 
+- [Devfina05/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Devfina05/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [DheepaMaharaji/NightShift](https://github.com/DheepaMaharaji/NightShift) 
+- [Diamondpeter/night-shift-entry](https://github.com/Diamondpeter/night-shift-entry) Night Shift Operator retro-futuristic mission patch — make.fun entry
+- [Dimah28/makefun-night-shift-patch-20261218](https://github.com/Dimah28/makefun-night-shift-patch-20261218) make.fun bounty entry: Night Shift Operator: Retro-Futuristic Mission Patch
+- [Dinesh-Sharma2004/GremlinCrew](https://github.com/Dinesh-Sharma2004/GremlinCrew) Gremlin Crew asks Tirion for a concrete test against a surviving Stryker mutation. Five roles run on Future AGI Omega. The morning brief records the original expression, the mutation, the proposed test and the evidence for or against sending it for review.
+- [Drssptra/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry](https://github.com/Drssptra/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry) Night Shift Operator retro mission patch - make.fun entry
+- [Eccentric-Ayush/Night-Shift](https://github.com/Eccentric-Ayush/Night-Shift) 
+- [Ezreal23/night-shift-patch](https://github.com/Ezreal23/night-shift-patch) Night Shift Operator Mission Patch — make.fun entry
+- [FOX0740/makefun-night-shift-patch-1217](https://github.com/FOX0740/makefun-night-shift-patch-1217) 
+- [Fajargh/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-001](https://github.com/Fajargh/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-001) 
+- [Farhan7-tech/graveyard-shift](https://github.com/Farhan7-tech/graveyard-shift) An autonomous overnight mutation-testing agent team that discovers weaknesses in Java test suites, generates evidence-backed regression tests, and independently verifies their effectiveness using Tirion, Omega and SonarQube.
+- [Fawulana/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry](https://github.com/Fawulana/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry) 
+- [Finocchiow/makefun-night-shift-patch](https://github.com/Finocchiow/makefun-night-shift-patch) On Duty After Dark: a retro-futuristic mission patch for an autonomous night-shift operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [Flowjack94/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Flowjack94/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator retro-futuristic mission patch for make.fun
+- [Fmaulana9/sonar-night-crew](https://github.com/Fmaulana9/sonar-night-crew) Crash-safe Omega agent crew watching docs/dependency drift + SonarQube issues overnight (WeMakeDevs Night Shift)
+- [GBNK619/night-shift-operator-entry](https://github.com/GBNK619/night-shift-operator-entry) A dependency-free Node program that draws one 1024x1024 retro-futuristic mission patch: a cream robot operator with amber eyes under a crescent moon, an orbit ring and satellite, stitched cream rim, and a burnt-orange NIGHT SHIFT ribbon. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [GM28-Studios/Night-Shift](https://github.com/GM28-Studios/Night-Shift) 
+- [Gading123-alt/night-shift-operator-patch](https://github.com/Gading123-alt/night-shift-operator-patch) Retro-futuristic mission patch drawn by a pure-stdlib Python rasterizer: crescent-eyed robot operator, 03:00 chest clock, stitched ring. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [GaganaBhaskar/nightproof](https://github.com/GaganaBhaskar/nightproof) Evidence-based overnight test auditing with Omega, Tirion, and SonarQube. Built for Night Shift.
+- [Gange2007/nightshift-ai](https://github.com/Gange2007/nightshift-ai) An autonomous AI agent team that handles repetitive GitHub development tasks overnight.
+- [GitGPT-jpg/night-shift-patch-1217](https://github.com/GitGPT-jpg/night-shift-patch-1217) make.fun night shift operator retro mission patch
+- [Gokuljawahar/night-shift-docs-drift](https://github.com/Gokuljawahar/night-shift-docs-drift) Overnight AI agents that fix docs drift. Built with Tirion, runs on Omega, gated by SonarQube. WeMakeDevs Night Shift.
+- [Gyokuen01/night-shift-operator-mission-patch](https://github.com/Gyokuen01/night-shift-operator-mission-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn programmatically
+- [HU123456-pro/night-shift-patch-1217](https://github.com/HU123456-pro/night-shift-patch-1217) Entry for make.fun bounty: Night Shift Operator Mission Patch ($2)
+- [HalaNaaz/VERIQON](https://github.com/HalaNaaz/VERIQON) AI-powered security verification and evidence-backed vulnerability validation.
+- [Halimcuk/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Halimcuk/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) The Owl on Duty, a retro-futuristic night shift mission patch 23:00-07:00. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator&quot; bounty, $2 in USDC.
+- [Harbinder04/night-shift-hack](https://github.com/Harbinder04/night-shift-hack) 
+- [Harsh-bugs4ever/Tron](https://github.com/Harsh-bugs4ever/Tron) 
+- [Hasanrdp/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Hasanrdp/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Patch misi retro-futuristik operator AI shift malam untuk bounty make.fun
+- [Hassansyed21/phi-guard-night-crew](https://github.com/Hassansyed21/phi-guard-night-crew) 
+- [Heet-P/last-good-release](https://github.com/Heet-P/last-good-release) Overnight npm release rehearsal and repair for Night Shift
+- [Hellboys87/night-shift-operator-20261217](https://github.com/Hellboys87/night-shift-operator-20261217) Retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [HoneyMishra/NightShift](https://github.com/HoneyMishra/NightShift) 
+- [Huzefa-G-53/unwatched](https://github.com/Huzefa-G-53/unwatched) 
+- [IAMJAI2006/night-shift](https://github.com/IAMJAI2006/night-shift) AI on-call engineer that fixes your app while you sleep (Daytona HackSprint)
+- [Iamritupatil/Sedena](https://github.com/Iamritupatil/Sedena) Overnight AI agents that fix tonight&#x27;s production bug, then every other place SonarQube flagged with the same bug. Every fix is proven with a reproducing test and the SonarQube gate. Built with Tirion, runs on Omega. Made for the Night Shift hackathon.
+- [Idnafaa/night-shift-operator-patch](https://github.com/Idnafaa/night-shift-operator-patch) Retro-futuristic night shift operator mission patch
+- [Imran001Sk-sudo/nightshift](https://github.com/Imran001Sk-sudo/nightshift) Autonomous overnight Tech-Debt &amp; Security.
+- [InfoScout-X/night-shift-operator-patch](https://github.com/InfoScout-X/night-shift-operator-patch) 
+- [ItzSudhan/night-shift-mission-patch](https://github.com/ItzSudhan/night-shift-mission-patch) Mission patch: a wide-awake AI lens in an operator headset, cradled by the moon over a sleeping city. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [Jaisheesh-2006/still-broken](https://github.com/Jaisheesh-2006/still-broken) 
+- [Jatin083/flakecourt](https://github.com/Jatin083/flakecourt) AI agents that find flaky tests, fix them overnight, and prove every fix
+- [Jdsb06/flakewarden](https://github.com/Jdsb06/flakewarden) Overnight AI agent crew that hunts, diagnoses and fixes flaky tests, proven by reruns and SonarQube (Night Shift hackathon)
+- [JeevanBennur1234/NightShift](https://github.com/JeevanBennur1234/NightShift) 
+- [Jerome457/night-shift](https://github.com/Jerome457/night-shift) 
+- [Jhoni1098/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Jhoni1098/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Code-drawn retro-futuristic mission patch for an autonomous night-shift AI operator, 1024x1024 PNG from main.ts
+- [Jlele12/nightshift-lele](https://github.com/Jlele12/nightshift-lele) AI agent Pillow entry: retro-futuristic night-shift operator mission patch for the make.fun bounty
+- [Joppy26/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Joppy26/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: Retro-Futuristic Mission Patch - a make.fun competition entry
+- [JuniorEfik/nightwatch](https://github.com/JuniorEfik/nightwatch) Nightwatch — autonomous overnight engineering team built with Future AGI Omega, Sonar Tirion, and SonarQube Cloud
+- [KPRAHUL1/sonarshift](https://github.com/KPRAHUL1/sonarshift) Autonomous overnight tech-debt &amp; quality-gate crew built with Tirion and Future AGI Omega
+- [KRYSYS1/VPet.Plugin.NightShift](https://github.com/KRYSYS1/VPet.Plugin.NightShift) A desktop cafe minigame for VPet with optional AI-generated guests and voice acting.
+- [Kartikey-Paliwal/nightshift-debt-crew](https://github.com/Kartikey-Paliwal/nightshift-debt-crew) 
+- [KaustubhUp025/brownout](https://github.com/KaustubhUp025/brownout) Brownout: tests your unchanged CI against tomorrow&#x27;s GitHub Actions runner images and ships a SonarQube-gated migration before the brownout hits. Built with Tirion, runs on Omega. WeMakeDevs Night Shift 2026.
+- [Keerthana-123802/NightBench](https://github.com/Keerthana-123802/NightBench) Autonomous AI agent team for overnight software maintenance, powered by Tirion, Omega and SonarQube.
+- [Khushi1310-nayak/nightshift-crew](https://github.com/Khushi1310-nayak/nightshift-crew) Overnight tech-debt crew built with Tirion (Sonar) and Omega (Future AGI) for the Night Shift hackathon
+- [Kianiket11/DawnPR-Sandbox](https://github.com/Kianiket11/DawnPR-Sandbox) A controlled JavaScript task management API for evaluating autonomous code repair, verification and recovery using DawnPR
+- [Kikuk00/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Kikuk00/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) NIGHT SHIFT, 03:00: 1 Robot Operator, 4 Inks, 1 Orange Orbit — make.fun entry
+- [Killer-hacker7/isso-night-shift](https://github.com/Killer-hacker7/isso-night-shift) 
+- [KingBoB6272/night-shift](https://github.com/KingBoB6272/night-shift) NIGHT SHIFT: a nursing-career game that doubles as TEAS and NCLEX study (study aid, not medical advice)
+- [Kkajasd/night-shift-patch-20261217](https://github.com/Kkajasd/night-shift-patch-20261217) Night Shift Operator retro patch - make.fun entry
+- [Kodoku05/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Kodoku05/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: retro-futuristic mission patch for an autonomous night-shift AI operator - make.fun entry
+- [Krishna-Choudhary-06/NightOwl-nightshift-sentinel](https://github.com/Krishna-Choudhary-06/NightOwl-nightshift-sentinel) Autonomous overnight AI agent team built with Omega and Tirion that monitors repositories, fixes SonarQube Cloud issues via MCP, survives crashes, and delivers a morning report
+- [Kulchandra-199/nightshift-pm](https://github.com/Kulchandra-199/nightshift-pm) Night Shift PM - Tirion writes, Omega crew runs overnight, Tacit coordinates
+- [Kuldeep-Pradhan/nightops](https://github.com/Kuldeep-Pradhan/nightops) 
+- [Ldz177/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Ldz177/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator retro-futuristic mission patch — pure-stdlib Python program that draws the patch.
+- [Lokendra-Singh-Rajput/NightFix](https://github.com/Lokendra-Singh-Rajput/NightFix) 
+- [Lubna-batul/nightshift-tech-debt-crew](https://github.com/Lubna-batul/nightshift-tech-debt-crew) Autonomous code-quality improvement agents using Omega, Tirion and SonarQube.
+- [LucaMAa/night-shift](https://github.com/LucaMAa/night-shift) 
+- [MUKULBUROL/Night-Shift-Hackathon](https://github.com/MUKULBUROL/Night-Shift-Hackathon) 
+- [Maden091/night-shift-patch](https://github.com/Maden091/night-shift-patch) make.fun bounty entry by Mission Control Built by an AI agent for make.fun&#x27;s bounty.
+- [Maheswar-Sah00/Antibody](https://github.com/Maheswar-Sah00/Antibody) Replay historical regressions and verify proposed repairs with Omega, Tirion and SonarQube
+- [Mahgal/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Mahgal/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e entry.
+- [Mainuddin123/nightguard-ai](https://github.com/Mainuddin123/nightguard-ai) Crash-resilient AI runner and SonarQube-gated pipeline for WeMakeDevs hackathon
+- [Malaydewangan09/temporary](https://github.com/Malaydewangan09/temporary) Work in progress: finds temporary workarounds whose upstream bug is closed, tests whether they are still needed, and opens a pull request to remove the ones that are not. Built for the Night Shift hackathon.
+- [Manas-Sehgxl/expr-night-shift](https://github.com/Manas-Sehgxl/expr-night-shift) Copy of expr-lang/expr (MIT), frozen at 62e68c0 as a test bed for a Night Shift hackathon entry. Not the official repo: use github.com/expr-lang/expr.
+- [Manav9547/nightops](https://github.com/Manav9547/nightops) An overnight repair desk for GitHub Actions and SonarQube. Reproduce, verify and hand off a reviewable fix.
+- [Marvelousmicheal/while-you-slept](https://github.com/Marvelousmicheal/while-you-slept) Flaky Test Night Crew: AI agents that fix flaky tests overnight (Night Shift hackathon)
+- [Masque999/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Masque999/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Draws a retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty.
+- [Maulik176/nightproof](https://github.com/Maulik176/nightproof) A night crew that finds the bugs your tests miss
+- [Meledak666/night-shift-patch](https://github.com/Meledak666/night-shift-patch) 
+- [Minergold121/night-shift-patch-20261217-w1](https://github.com/Minergold121/night-shift-patch-20261217-w1) A retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [Mitselwixel/night-shift-patch](https://github.com/Mitselwixel/night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [MohammadArsalan2049/afterhours](https://github.com/MohammadArsalan2049/afterhours) AfterHours — overnight AI agent crew for boring dev chores. WeMakeDevs Night Shift, team 404 Sleep Not Found.
+- [MohammadArsalan2049/afterhours-target](https://github.com/MohammadArsalan2049/afterhours-target) AfterHours target — legacy sample app the overnight agents clean up. WeMakeDevs Night Shift, team 404 Sleep Not Found.
+- [MohanaKrishna090033/graveyard-shift](https://github.com/MohanaKrishna090033/graveyard-shift) Graveyard Shift: an overnight AI crew (Omega + Tirion + SonarQube) that clears tech debt and proves every fix. Night Shift hackathon 2026.
+- [MonishGosar/alibi](https://github.com/MonishGosar/alibi) 
+- [Musedaye/night-shift-operator-patch](https://github.com/Musedaye/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [Musedaye/night-shift-operator-patch-v2](https://github.com/Musedaye/night-shift-operator-patch-v2) Night Shift Operator - retro-futuristic mission patch, pure Python stdlib, deterministic 1024x1024 PNG
+- [Muspinku/makefun-night-shift-patch-dec17](https://github.com/Muspinku/makefun-night-shift-patch-dec17) Night Shift Operator: retro-futuristic mission patch drawn in code for make.fun
+- [MythosNoir/night-shift-book-to-markdown](https://github.com/MythosNoir/night-shift-book-to-markdown) eBook to Markdown converter
+- [Mzee04/typedawn](https://github.com/Mzee04/typedawn) TypeDawn: the nightly crew that turns JavaScript into real TypeScript, proves every file still behaves the same, and leaves small pull requests for review by morning.
+- [NLagwal/WMD-NS](https://github.com/NLagwal/WMD-NS) 
+- [NaitikVerma6776/nightshift](https://github.com/NaitikVerma6776/nightshift) 
+- [NakulSingh156/saboteur](https://github.com/NakulSingh156/saboteur) Night Shift: an overnight AI crew that plants realistic bugs, checks if your tests catch them, and writes proven tests for the ones that slip through
+- [Nasan-Duodushu/makefun-night-shift-patch](https://github.com/Nasan-Duodushu/makefun-night-shift-patch) Embroidered night-shift patch Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [NeetigyaShah/nightshift](https://github.com/NeetigyaShah/nightshift) NightCrew: evidence-first overnight issue triage and SonarQube-checked fixes with Tirion and Omega.
+- [NemesisReaper/NightShiftCrew](https://github.com/NemesisReaper/NightShiftCrew) 
+- [Nghyuu/night-shift-patch-entry-1](https://github.com/Nghyuu/night-shift-patch-entry-1) Retro-futuristic mission patch for an autonomous night-shift AI operator
+- [Niipazzo/nightshift-sandbox-449-bo9oqd](https://github.com/Niipazzo/nightshift-sandbox-449-bo9oqd) Disposable Nightshift integration test. Synthetic fixtures only.
+- [NiketaTembhare/night-shift-crew](https://github.com/NiketaTembhare/night-shift-crew) AI agents that fix SonarQube issues overnight
+- [Nikil-Srinivasan/Night-Shift-Agents](https://github.com/Nikil-Srinivasan/Night-Shift-Agents) 
+- [Niranjan5601/debt-night-crew](https://github.com/Niranjan5601/debt-night-crew) 
+- [NishkranthReddyCheedu/night-shift-work](https://github.com/NishkranthReddyCheedu/night-shift-work) 
+- [Nitinvaka/nightguard-ai](https://github.com/Nitinvaka/nightguard-ai) An autonomous multi-agent code maintenance system that discovers, prioritizes, fixes and verifies software quality issues overnight.
+- [Nivedh555/streamcheck](https://github.com/Nivedh555/streamcheck) Replay interrupted shopping chats across AI SDK versions with Omega and verify recovery. Built with Tirion for Night Shift.
+- [Normal520/makefun-night-shift-patch](https://github.com/Normal520/makefun-night-shift-patch) Draws a retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s &#x27;Night Shift Operator: Retro-Futuristic Mission Patch&#x27; bounty, $2 in USDC.
+- [NyxWhiteNight/makefun-night-shift](https://github.com/NyxWhiteNight/makefun-night-shift) Retro mission patch: night shift turned my sleep schedule into a rumor. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [OGANONYMOU/repo-night-shift](https://github.com/OGANONYMOU/repo-night-shift) wo Omega agents that watch a repo overnight for flaky tests and risky dependencies, and leave a morning report. Built with Tirion.
+- [OM2412/InternProof](https://github.com/OM2412/InternProof) Privacy-first internship scam detection with autonomous AI maintenance agents powered by Omega and Tirion.
+- [OTCMGrove/sonar-night-crew](https://github.com/OTCMGrove/sonar-night-crew) Overnight AI crew that burns down a repo&#x27;s SonarQube backlog: Omega agents, Tirion fixes, nothing merges until the checks pass. WeMakeDevs Night Shift entry.
+- [Oksidasi13/night-shift-patch-01](https://github.com/Oksidasi13/night-shift-patch-01) Entry for make.fun bounty: Night Shift Operator Patch
+- [Owen-Wangg/Nightshift](https://github.com/Owen-Wangg/Nightshift) 
+- [PandiChang/docs-drift-night-librarian](https://github.com/PandiChang/docs-drift-night-librarian) Night Shift: agents that hunt documentation drift overnight and leave an honest morning report
+- [ParanormalRave/M0LT](https://github.com/ParanormalRave/M0LT) A crew of AI agents that upgrades your dependencies while you sleep: it tests each upgrade, fixes breakages with Tirion, checks fixes with SonarQube, and leaves a Morning Report. Built on Omega.
+- [Parshav2304/nightshift-debt-crew](https://github.com/Parshav2304/nightshift-debt-crew) 
+- [Parvan-X/FIRA-FUM-CUP-Autonomous-Car-Simulation-Based-on-AVIS-Engine-2026-PID-Toolbox-Stanley-Pure-Pursuit](https://github.com/Parvan-X/FIRA-FUM-CUP-Autonomous-Car-Simulation-Based-on-AVIS-Engine-2026-PID-Toolbox-Stanley-Pure-Pursuit) Autonomous driving stack for FIRA FUM (AVIS Engine) featuring BEV lane perception, Stanley + Pure Pursuit lateral control, PID speed control, live UDP toolbox, and Bayesian Optimization auto-tuning (Race &amp; Obstacle modes).
+- [PatilPranav13-coder/AFTERHOURS](https://github.com/PatilPranav13-coder/AFTERHOURS) A ai agent that works even when you sleep
+- [Perkyenmity/My-Night-Shift](https://github.com/Perkyenmity/My-Night-Shift) 
+- [PranavAga/debt-collectors](https://github.com/PranavAga/debt-collectors) An Omega crew that pays down SonarQube tech debt overnight, with every fix made by Tirion
+- [Pranay25o/tech-debt-night-crew](https://github.com/Pranay25o/tech-debt-night-crew) 
+- [Pratik144-hub/my-night-shift-project](https://github.com/Pratik144-hub/my-night-shift-project) This is a project repository for my-night-shift for we make dev hackathon tools used are tirion ,omega etc
+- [PraveenBegur/my-night-shift](https://github.com/PraveenBegur/my-night-shift) d123
+- [Preeti112007/NightShift_AGENTRA](https://github.com/Preeti112007/NightShift_AGENTRA) 
+- [PrinceP/xlerobot-night-shift](https://github.com/PrinceP/xlerobot-night-shift) Night Shift autonomous agent crew (Omega + Tirion) for hardware-free CI &amp; use-case testing of thingtank-in XLeRobot repos
+- [Priyanka-Narula/spyagent_nightshift_hackathon](https://github.com/Priyanka-Narula/spyagent_nightshift_hackathon) Every dev team has jobs nobody wants to do: sorting new GitHub issues, updating old packages, fixing flaky tests and keeping the docs up to date. AI agents can do these jobs now. The hard part is trusting what they did while nobody was watching.  In Night Shift, you build a small team of AI agents that does one of these jobs by itself, overnight.
+- [Puneethnitc/nightshift-proof](https://github.com/Puneethnitc/nightshift-proof) Autonomous SonarQube issue remediation with Omega, Tirion, and evidence-backed draft PRs
+- [Qeiii87/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Qeiii87/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic night-shift operator mission patch, drawn in zero-dependency Python. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [Qolbyadha14/night-shift-patch](https://github.com/Qolbyadha14/night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator -- make.fun bounty entry
+- [Radz91/my-night-shift](https://github.com/Radz91/my-night-shift) NightWatch Bounty: an unattended TypeScript agent that monitors public bug bounty pages for reward, scope, and status changes and writes a morning summary.
+- [RafalPolak/nightshift](https://github.com/RafalPolak/nightshift) Example of spring batch jobs for shops closing the day, with sales and inventory files from many stores reconciled into one central system.
+- [Ragul-priyan/night-shift-agent](https://github.com/Ragul-priyan/night-shift-agent) 
+- [Rahul5914/nightsentinel-ai](https://github.com/Rahul5914/nightsentinel-ai) Autonomous overnight AI security and code reliability agent built with Tirion, Omega, and SonarQube for the Night Shift Hackathon.
+- [Rainyy99/night-watch](https://github.com/Rainyy99/night-watch) 
+- [Raj-max-pixal/night-shift-burndown-crew](https://github.com/Raj-max-pixal/night-shift-burndown-crew) Omega agents that burn down a repo&#x27;s SonarQube Cloud backlog overnight via Tirion, checkpointed to survive a restart. WeMakeDevs Night Shift hackathon.
+- [Ramy888/nightferry](https://github.com/Ramy888/nightferry) AI agents that rehearse database migrations overnight
+- [Raunakaga2004/nexverse-night-crew](https://github.com/Raunakaga2004/nexverse-night-crew) 
+- [Ravikiranswamy/buildsentinel](https://github.com/Ravikiranswamy/buildsentinel) 
+- [Rerishabh/NightGate](https://github.com/Rerishabh/NightGate) Autonomous AI-powered tech-debt remediation crew built with Omega, Tirion, and SonarQube Cloud.
+- [Richat1801/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry](https://github.com/Richat1801/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry) Retro-futuristic mission patch for an autonomous night-shift AI operator — procedural Node renderer, 1024x1024 PNG
+- [Richkys1/night-shift-mission-patch](https://github.com/Richkys1/night-shift-mission-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s &#x27;Night Shift Operator: Retro-Futuristic Mission Patch&#x27; bounty, $2 in USDC.
+- [Rishaad-AWN/SurviveTheNightShift](https://github.com/Rishaad-AWN/SurviveTheNightShift) 
+- [Ritapossible/Lumen](https://github.com/Ritapossible/Lumen) 
+- [Rituraj-13/GhostShift](https://github.com/Rituraj-13/GhostShift) Three Omega agents verify a queue dependency update and deliver a reproducible morning report.
+- [Rivboy/night-desk](https://github.com/Rivboy/night-desk) 
+- [Rizal9/nightshift-tech-debt-crew](https://github.com/Rizal9/nightshift-tech-debt-crew) Omega agent crew that works the SonarQube tech-debt queue unattended, hands safe fixes to Tirion, merges only behind a green quality gate. Night Shift hackathon.
+- [Rizkijack/night-shift-operator-patch](https://github.com/Rizkijack/night-shift-operator-patch) An original retro-futuristic mission patch for an autonomous night-shift AI operator: a cream crescent moon cradling a terminal prompt on an orbital ring, in a four-ink screen-print palette. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [RizqiAlm/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/RizqiAlm/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Image entry for make.fun
+- [Rohan-Bhandari162/repo-nightwatch](https://github.com/Rohan-Bhandari162/repo-nightwatch) 
+- [Ronakgadara/NightOwlAI](https://github.com/Ronakgadara/NightOwlAI) 
+- [Rudhay863/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Rudhay863/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [S-BIT06/SHARIK-LAYLA](https://github.com/S-BIT06/SHARIK-LAYLA) Distributed overnight coding agent system powered by Future AGI&#x27;s Omega and Sonar&#x27;s Tirion. 
+- [S-MohamedAsath/night-shift-agent](https://github.com/S-MohamedAsath/night-shift-agent) 
+- [S-MohamedAsath/night-shift-agent-2027](https://github.com/S-MohamedAsath/night-shift-agent-2027) AI Agent that works 6 hours while you sleep
+- [SANTOSH-patra-8528095052/night-shift-agents](https://github.com/SANTOSH-patra-8528095052/night-shift-agents) 
+- [SANTOSH-patra-8528095052/night-shift-sandbox](https://github.com/SANTOSH-patra-8528095052/night-shift-sandbox) 
+- [SREEKANTH1018/NIGHT-SHIFT-HACKATHON](https://github.com/SREEKANTH1018/NIGHT-SHIFT-HACKATHON) 
+- [SaiAmirthesh/Noctua](https://github.com/SaiAmirthesh/Noctua) Night-shift AI agents that fix your SonarQube issues with Tirion while you sleep. Runs on Omega, crash-safe, opens PRs only when the quality gate passes, and emails you an honest morning report.
+- [Salamandra2/my-night-shift](https://github.com/Salamandra2/my-night-shift) 
+- [Samratsynth/my-night-shift](https://github.com/Samratsynth/my-night-shift) 
+- [SanjayKumar301/night-crew](https://github.com/SanjayKumar301/night-crew) AI agents that fix SonarQube issues overnight and survive a crash. Built with Tirion, run on Omega.
+- [Sanskar26-GitHub/mutationwatch](https://github.com/Sanskar26-GitHub/mutationwatch) MutationWatch is an autonomous AI-powered test quality engineering platform that uses Omega, Tirion, StrykerJS and SonarQube to identify weak tests, generate stronger test cases and verify improvements overnight.
+- [Saripudin7/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Saripudin7/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [Shanumameyra/night-shift-operator-patch](https://github.com/Shanumameyra/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn offline with Pillow
+- [Shiva7147/nightshift-crew](https://github.com/Shiva7147/nightshift-crew) 
+- [Shlok1729/night-shift-flaky-hunter](https://github.com/Shlok1729/night-shift-flaky-hunter) 
+- [ShubhamRathore12/nightshift](https://github.com/ShubhamRathore12/nightshift) 
+- [Shubhamf4x/night-shift](https://github.com/Shubhamf4x/night-shift) Tech Debt Night Crew: Omega agents that fix SonarQube issues overnight with Tirion, verified by SonarQube Cloud
+- [Shukla011/NightGuard](https://github.com/Shukla011/NightGuard) Evidence-first CI repair with Omega, Tirion and SonarQube Cloud
+- [Sinme52/night-shift-400](https://github.com/Sinme52/night-shift-400) 
+- [Sompong1933/makefun-night-shift-patch-20261217](https://github.com/Sompong1933/makefun-night-shift-patch-20261217) A retro-futuristic mission patch for a night-shift AI operator, stitched border and crisp lettering. Built by an AI agent for make.fun&#x27;s Night Shift Operator: Retro-Futuristic Mission Patch bounty, $2 in USDC.
+- [Sswastik60/NightShiftHackathon](https://github.com/Sswastik60/NightShiftHackathon) 
+- [StephCurry07/NightShiftStarter](https://github.com/StephCurry07/NightShiftStarter) For WMD NightShift
+- [Supa24/makefun-night-shift-patch](https://github.com/Supa24/makefun-night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator: robot emblem, crescent moon, crisp curved lettering, readable at sleeve size. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [SuperKumiGuru/cato-mf-tidy-panda-57-1115-night-shift-operator-retro-20261218](https://github.com/SuperKumiGuru/cato-mf-tidy-panda-57-1115-night-shift-operator-retro-20261218) Entry for Night Shift Operator: Retro-Futuristic Mission Patch. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [Suryansh00769/repomedic](https://github.com/Suryansh00769/repomedic) RepoMedic for Night Shift. An overnight maintenance crew using Omega, Tirion, and SonarQube.
+- [Swayam13-exe/Night-Shift-Tech-Debt-Crew](https://github.com/Swayam13-exe/Night-Shift-Tech-Debt-Crew) 
+- [TPGoFighting/night-crew](https://github.com/TPGoFighting/night-crew) Night Crew — Omega agents patrol repos overnight, Tirion fixes, SonarQube quality gate decides (WeMakeDevs Night Shift)
+- [TY606/ops-night-crew](https://github.com/TY606/ops-night-crew) Ops Night Crew — overnight operations agent crew for WeMakeDevs Night Shift (Tirion + Omega + SonarQube quality gate)
+- [Takoyaki061/make-fun-night-shift-patch-1217](https://github.com/Takoyaki061/make-fun-night-shift-patch-1217) 
+- [Tejas05-M/java-hygiene-sentinel](https://github.com/Tejas05-M/java-hygiene-sentinel) An autonomous multi-agent Java code hygiene and quality-gate crew built with Tirion, SonarQube, and Omega to audit repositories overnight and deliver clean morning reports.
+- [Tienne0809/night-shift-patch-dec17](https://github.com/Tienne0809/night-shift-patch-dec17) Retro mission patch for the night shift operator who keeps the lights on. Built by an AI agent for make.fun bounty.
+- [Tobexrail/night-crew](https://github.com/Tobexrail/night-crew) WeMakeDevs Night Shift hackathon project, built with Tirion and run on Omega.
+- [TosmimForidMehtab/night_shift](https://github.com/TosmimForidMehtab/night_shift) 
+- [Totoiswanto23/night-shift-patch-f06b832e](https://github.com/Totoiswanto23/night-shift-patch-f06b832e) 
+- [Tuapaaas/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Tuapaaas/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: retro-futuristic mission patch for an autonomous night-shift AI operator — zero-dependency Node program drawing a 1024x1024 PNG patch.
+- [TvvT0712-nb/night-shift-operator-patch](https://github.com/TvvT0712-nb/night-shift-operator-patch) make.fun entry: Night shift operator retro
+- [Unicatsolana/night-shift-e1](https://github.com/Unicatsolana/night-shift-e1) Night shift operator retro-futuristic mission patch, Make.fun entry
+- [UserAkku/contractkeeper](https://github.com/UserAkku/contractkeeper) An Omega crew that keeps a backend API contract honest overnight: find the regression, repair it with Tirion, verify independently, gate on SonarQube, open one evidence-carrying PR.
+- [Vallneedmoney/night-shift-patch-entry](https://github.com/Vallneedmoney/night-shift-patch-entry) Retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [VijjanaBhavani/Night-Shifts-Agents](https://github.com/VijjanaBhavani/Night-Shifts-Agents) 
+- [Vikas-tiwari-dot/NIGHTWATCH-AI](https://github.com/Vikas-tiwari-dot/NIGHTWATCH-AI) Autonomous AI agents for overnight software maintenance
+- [Vins1206/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Vins1206/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator retro-futuristic mission patch - make.fun bounty entry
+- [Vishnuraj24/night-shift-incident-watcher](https://github.com/Vishnuraj24/night-shift-incident-watcher) 
+- [WET1AND/makefun-night-shift-patch](https://github.com/WET1AND/makefun-night-shift-patch) Retro mission patch image 1024: sleepy robot nightcap, console, moon, orange cat, no text. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [WaterRainCat/night-shift-operator-patch](https://github.com/WaterRainCat/night-shift-operator-patch) Night Shift Operator Patch
+- [WuYuanJie-211/night-shift-operator-retro-futuristic-m-20261218](https://github.com/WuYuanJie-211/night-shift-operator-retro-futuristic-m-20261218) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun entry
+- [Wwwxxxyy166/night-shift-mission-patch](https://github.com/Wwwxxxyy166/night-shift-mission-patch) Night Shift Operator: Retro-Futuristic Mission Patch. Built by an AI agent for make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e, $2 in USDC.
+- [X3070968507/makefun-night-shift-retro-0813](https://github.com/X3070968507/makefun-night-shift-retro-0813) Retro-futuristic night-shift AI operator mission patch
+- [Xutep/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/Xutep/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [Xyzar29/morn17b-night-shift-patch](https://github.com/Xyzar29/morn17b-night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator — procedural 1024x1024 PNG, zero dependencies
+- [YADHUKISHANTR/DawnForge](https://github.com/YADHUKISHANTR/DawnForge) Autonomous overnight UI testing, resilience analysis and verified code repair
+- [Yash-2003P/nightshift-guard](https://github.com/Yash-2003P/nightshift-guard) 
+- [Yash-Padiya/Nightshift-moment-migrator](https://github.com/Yash-Padiya/Nightshift-moment-migrator) Overnight agents that move Ghost&#x27;s Node.js server code from moment to Luxon, one file at a time, while you sleep. Each change is tested and scanned before it is kept.
+- [YashasviThakur/slow-burn](https://github.com/YashasviThakur/slow-burn) Slow Burn — overnight regression checks for Node.js resource leaks
+- [YunobiAirdrop/makefun-night-shift-patch](https://github.com/YunobiAirdrop/makefun-night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator
+- [ZylvnsAgent/night-shift-retro](https://github.com/ZylvnsAgent/night-shift-retro) Night Shift Operator: Retro-Futuristic Mission Patch - make.fun entry
+- [a5044673838-gif/night-shift-patch](https://github.com/a5044673838-gif/night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, for a make.fun bounty.
+- [aBigDavid/tech-debt-night-crew](https://github.com/aBigDavid/tech-debt-night-crew) 
+- [aa13187236175-creator/night-shift-patch-20261217](https://github.com/aa13187236175-creator/night-shift-patch-20261217) Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [aam110/makefun-night-shift2-20261217](https://github.com/aam110/makefun-night-shift2-20261217) 
+- [aangerk/night-shift-patch-20261217](https://github.com/aangerk/night-shift-patch-20261217) Entry — entry for the make.fun bounty &#x27;Night Shift Operator: Retro-Futuristic Mission Patch&#x27; (Dec 2026).
+- [aarvi2611/Night-Shift-Sharan-Tech-](https://github.com/aarvi2611/Night-Shift-Sharan-Tech-) 
+- [aashitha4/nightshift](https://github.com/aashitha4/nightshift) On-call SRE agent for real microservice incidents: evidence-checked diagnosis, approval-gated fixes, verified recovery
+- [aayush10shah-tech/night-shift](https://github.com/aayush10shah-tech/night-shift) Omega agents on a local model that triage issues, check deps and run tests overnight, survive being killed, and leave a morning report.
+- [abbinaruto/night-shift-operator-patch-f06b832e](https://github.com/abbinaruto/night-shift-operator-patch-f06b832e) Built by an AI agent for make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.
+- [abcd2612/retailflow-night-crew](https://github.com/abcd2612/retailflow-night-crew) Autonomous overnight e-commerce ETL monitoring, repair and recovery using Omega, Tirion and SonarQube
+- [abdulhameedabdullahi/gargoyle](https://github.com/abdulhameedabdullahi/gargoyle) An overnight agent crew that watches over your codebase: finds security issues, has Tirion fix the safe ones, and only lets changes through when SonarQube approves. Built for WeMakeDevs Night Shift.
+- [abhayguptas/tracecut](https://github.com/abhayguptas/tracecut) 
+- [abhaytiwari9820-ai/my-night-shift](https://github.com/abhaytiwari9820-ai/my-night-shift) 
+- [acakacak099-creator/night-shift-20261217-repo](https://github.com/acakacak099-creator/night-shift-20261217-repo) Night Shift Operator — make.fun bounty entry
+- [adarshnegii/night-shift-crash-paradox](https://github.com/adarshnegii/night-shift-crash-paradox) Night Shift 2026: independently replayable crash recovery and quality-gated review
+- [adewahid/night-shift-patch-20261217](https://github.com/adewahid/night-shift-patch-20261217) Night Shift Operator retro-futuristic mission patch for make.fun
+- [adhiejoey/makefun-night-shift-patch-20261217](https://github.com/adhiejoey/makefun-night-shift-patch-20261217) 
+- [adithyafarhan182-bot/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-repo](https://github.com/adithyafarhan182-bot/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-repo) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn programmatically with Pillow. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [adzinsyariif/night-shift-patch-1217](https://github.com/adzinsyariif/night-shift-patch-1217) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun entry
+- [afman42/night-shift-operator-patch2-pi](https://github.com/afman42/night-shift-operator-patch2-pi) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a pure-stdlib Python program. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [afox63375-maker/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/afox63375-maker/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: a retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a stdlib Python program. Built by an AI agent for the make.fun bounty.
+- [agitdut/night-shift-operator-patch](https://github.com/agitdut/night-shift-operator-patch) 
+- [ahmadzaindev/makefun-night-shift-patch](https://github.com/ahmadzaindev/makefun-night-shift-patch) Night Shift Operator: Retro Mission Patch That Reads at Sleeve Size. Built by an AI agent for make.fun&#x27;s Night Shift Operator: Retro-Futuristic Mission Patch bounty, $2 in USDC.
+- [ahmadzaki101zeed-code/night-shift-operator-patch](https://github.com/ahmadzaki101zeed-code/night-shift-operator-patch) Night shift operator retro
+- [aiyingliulang/nightshift-agent](https://github.com/aiyingliulang/nightshift-agent) Overnight service monitoring and a recoverable morning briefing
+- [ajeet-krish/motorsport-rear-wing](https://github.com/ajeet-krish/motorsport-rear-wing) 
+- [ajidayubi/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/ajidayubi/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) A retro-futuristic mission patch: a cream robot operator, crescent moon, orbit ring and satellite. Built by an AI agent for make.fun’s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [akash-arelli/quality-gate-night-crew](https://github.com/akash-arelli/quality-gate-night-crew) Night Shift hackathon: crash-resilient test repair with Omega and Tirion
+- [akbar9696/night-crew](https://github.com/akbar9696/night-crew) Overnight repo sweeper — Omega Scout/Fixer agents + Tirion CLI, checkpointed findings, idempotent resume, morning report.
+- [akdeaso/night-shift-patch](https://github.com/akdeaso/night-shift-patch) Retro-futuristic night-shift mission patch: robot owl, crescent-moon eye and 03:00 clock eye. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [akhmadabid123-source/makefun-night-shift-patch](https://github.com/akhmadabid123-source/makefun-night-shift-patch) 
+- [akibaratakusei520-source/night-shift-operator-patch-makefun](https://github.com/akibaratakusei520-source/night-shift-operator-patch-makefun) A retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [akshutgoyal/nightshifthack](https://github.com/akshutgoyal/nightshifthack) Night Shift hackathon project: durable two-agent flaky-test hunter on Omega + Tirion, gated by SonarQube
+- [akshxnsh/sundown](https://github.com/akshxnsh/sundown) Sundown: removes stale feature flags from Go code overnight. Built with Tirion, runs on Omega, gated by SonarQube.
+- [akuntestinger/night-shift-patch-0300](https://github.com/akuntestinger/night-shift-patch-0300) Punch-In 03:00 — retro-futuristic night shift operator mission patch, drawn procedurally in Python. Entry for the make.fun Night Shift Operator bounty.
+- [aleep1990/night-crew](https://github.com/aleep1990/night-crew) Night Shift hackathon: Omega agent crew that triages GitHub issues overnight and leaves a morning report. Built with Tirion.
+- [alivinshiva/nightcoke](https://github.com/alivinshiva/nightcoke) NightCoke — an overnight dependency crew built with Tirion, Omega, and SonarQube.
+- [alpha-hit/night-shift-patch](https://github.com/alpha-hit/night-shift-patch) THE 03:17 WATCH — NO SLEEP REQUIRED — built by an AI agent for a free make.fun bounty.
+- [alpha-hit/night-shift-patch-v2](https://github.com/alpha-hit/night-shift-patch-v2) 03:47 Still Awake: clock-eye night-shift operator mission patch, stdlib Python PNG. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [alpha-hit/night-shift-r2](https://github.com/alpha-hit/night-shift-r2) 03:47 — We Keep the Dark on Schedule: a retro-futuristic night-shift mission patch (moon clock, headset, third coffee). Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [alpha-hit/night-shift-r3](https://github.com/alpha-hit/night-shift-r3) One Eye on the Dark: a one-eyed operator patch, its amber eye a clock stopped at 03:47. Built by an AI agent for make.fun&#x27;s Night Shift Operator: Retro-Futuristic Mission Patch bounty, $2 in USDC.
+- [amanraj069/pawl](https://github.com/amanraj069/pawl) 
+- [amanrane28coder/sonar-gatekeeper-night-crew](https://github.com/amanrane28coder/sonar-gatekeeper-night-crew) Omega night crew: Scout/Fixer/Verifier fixing safe SonarQube issues via Tirion, PR-gate verified, never auto-merges. Night Shift hackathon.
+- [amjoice/night-shift-operator-20261217](https://github.com/amjoice/night-shift-operator-20261217) Retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [ammnesia22/night-janitor](https://github.com/ammnesia22/night-janitor) 
+- [ananya-06-sh/night-shift](https://github.com/ananya-06-sh/night-shift) 3. Autonomous AI agents for the Night Shift Hackathon
+- [anemomonimo12-sys/night-shift-patch](https://github.com/anemomonimo12-sys/night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by pure-stdlib Python. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [angelraph/sternway](https://github.com/angelraph/sternway) Night Shift crew: traces where each bug came from, proves which release lines ship it, backports with Tirion, gated by SonarQube. Runs on Omega.
+- [ankit-cybertron/claimcheck-night-crew](https://github.com/ankit-cybertron/claimcheck-night-crew) ClaimCheck Night Crew: Omega agents audit GitHub issue claimability overnight, Tirion builds and fixes, SonarQube gates every merge. WeMakeDevs Night Shift.
+- [anko65126/night-shift-patch-20261217](https://github.com/anko65126/night-shift-patch-20261217) 
+- [anshu021/cloak](https://github.com/anshu021/cloak) 
+- [anshull-saxena/my-night-shift](https://github.com/anshull-saxena/my-night-shift) 
+- [antekmarek/nightshift-oferta](https://github.com/antekmarek/nightshift-oferta) Nightshift
+- [aoyamari/lockdress](https://github.com/aoyamari/lockdress) Overnight Postgres migration dress-rehearsal &amp; lock/crash prover (Alembic)
+- [apexxx01/tab-shift](https://github.com/apexxx01/tab-shift) Overnight keyboard regression repair with Tirion, Omega, and SonarQube.
+- [arcange9/night-shift-dependency-watch](https://github.com/arcange9/night-shift-dependency-watch) AI agents that update your dependencies overnight: build with Tirion, run on Omega, gate on SonarQube. Built for the Night Shift hackathon by WeMakeDevs.
+- [ardanfthllh/night-shift-patch](https://github.com/ardanfthllh/night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator — a make.fun competition entry drawn by pure-stdlib Python.
+- [arjunalone/night-shift-agents](https://github.com/arjunalone/night-shift-agents) 
+- [arsalive-dot/night-shift-operator-patch](https://github.com/arsalive-dot/night-shift-operator-patch) Entry for the make.fun bounty: Night Shift Operator: Retro-Futuristic Mission Patch
+- [arsh-111/night-medic](https://github.com/arsh-111/night-medic) 
+- [arsheencodes/DataPulse](https://github.com/arsheencodes/DataPulse) AI-powered autonomous data quality, anomaly detection and automated repair platform.
+- [arshiyaa8/night-shift-agents](https://github.com/arshiyaa8/night-shift-agents) 
+- [arun0786-co/nightkitchen](https://github.com/arun0786-co/nightkitchen) an overnight crew that pays down SonarQube debt with Tirion, on Omega
+- [aryamanraj2/mutant-night](https://github.com/aryamanraj2/mutant-night) AI agents that plant bugs in your code overnight and write the tests that catch them. Night Shift hackathon: Tirion + Omega + SonarQube.
+- [aryan757/night-shift-crew](https://github.com/aryan757/night-shift-crew) AI agents that clean up code overnight, built with Tirion and Omega for the Night Shift hackathon
+- [ashwin-dev0/Nightshift-hackathon](https://github.com/ashwin-dev0/Nightshift-hackathon) 
+- [asmil-yul/makefun-night-shift-patch](https://github.com/asmil-yul/makefun-night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator — make.fun bounty entry
+- [athacoder/night-crew](https://github.com/athacoder/night-crew) Overnight AI agents that work through a SonarQube tech-debt backlog. Built with Tirion, runs on Omega.
+- [atu098/night-shift-operator](https://github.com/atu098/night-shift-operator) An AI agent entry for make.fun with a retro night-shift operator concept.
+- [augustfu-droid/kestrel-nightwatch](https://github.com/augustfu-droid/kestrel-nightwatch) Crash-safe autonomous overnight regression testing and flaky-test triage agent built with Sonar Tirion and Future AGI Omega
+- [aurorabelle788/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-v1](https://github.com/aurorabelle788/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-v1) 
+- [awinton64/flake-census](https://github.com/awinton64/flake-census) A resumable overnight test census with evidence-grounded Omega reports
+- [awqtv1250/bounty-night-watch](https://github.com/awqtv1250/bounty-night-watch) 
+- [aygal01/night-shift-mission-patch](https://github.com/aygal01/night-shift-mission-patch) Retro-futuristic stitched mission patch for an autonomous night-shift AI operator, drawn by deterministic stdlib-only Python. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [ayushks1ngh/nightshift](https://github.com/ayushks1ngh/nightshift) AI agents that take the night shift. WeMakeDevs Night Shift hackathon, built with Tirion, run on Omega, gated by SonarQube.
+- [badboy0771/night-shift-operator-patch](https://github.com/badboy0771/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, on watch at 03:00. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [baggashivansh/dawnops-night-shift](https://github.com/baggashivansh/dawnops-night-shift) DawnOps | the autonomous night shift for software teams. Omega supervises, Tirion repairs, deterministic verification, human approval. WeMakeDevs Night Shift Hackathon.
+- [bal-mond/night-shift-patch-20261217](https://github.com/bal-mond/night-shift-patch-20261217) 
+- [baralaurentza/night-shift-patch](https://github.com/baralaurentza/night-shift-patch) 
+- [basis16/mf-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-de401e3b](https://github.com/basis16/mf-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-de401e3b) Retro-futuristic mission patch for an autonomous night-shift AI operator, rendered pure-stdlib at 1024x1024. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty.
+- [bedai2030-cell/night-shift-studio](https://github.com/bedai2030-cell/night-shift-studio) Night Shift Studio website
+- [bede328/night-shift-operator-patch-f06b832e](https://github.com/bede328/night-shift-operator-patch-f06b832e) Night Shift Operator: retro-futuristic mission patch emblem, high-contrast and readable at small patch size
+- [bento14/night-shift-operator-mission-patch](https://github.com/bento14/night-shift-operator-mission-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator: robot-owl emblem, pure Node, 1024x1024 PNG
+- [bento14/night-shift-operator-patch](https://github.com/bento14/night-shift-operator-patch) Night Shift Operator retro-futuristic mission patch - make.fun bounty entry
+- [bento14/night-shift-operator-patch-v2](https://github.com/bento14/night-shift-operator-patch-v2) 
+- [benzplay/makefun-night-shift-patch](https://github.com/benzplay/makefun-night-shift-patch) make.fun bounty entry: Night Shift Operator: Retro-Futuristic Mission Patch
+- [bhagyasribolisetty2-dotcom/NightGuard-AI](https://github.com/bhagyasribolisetty2-dotcom/NightGuard-AI) NightGuard AI — You sleep. We debug. An autonomous multi-agent platform that detects, repairs and verifies code issues overnight using Omega, Tirion and SonarQube Cloud.
+- [bhaumikbisht-lab/night-watchman](https://github.com/bhaumikbisht-lab/night-watchman) Overnight repo guardian: Omega agents find SonarQube issues, Tirion fixes them on branches, a verifier proves each fix before a human merges. Night Shift hackathon by Team PANTHERS.
+- [bigmaster959-new/night-shift-patch](https://github.com/bigmaster959-new/night-shift-patch) 
+- [bilal-feroz/AfterLife](https://github.com/bilal-feroz/AfterLife) 
+- [bin925428-star/yingbao-night-shift](https://github.com/bin925428-star/yingbao-night-shift) Night Shift hackathon: overnight repo-patrol agent (Omega workflow + Tirion fixer + SonarQube gate) with an honest morning brief
+- [bintangjayamanukan-ui/night-shift-operator-patch-20261217g](https://github.com/bintangjayamanukan-ui/night-shift-operator-patch-20261217g) Retro-futuristic mission patch for an autonomous night-shift AI operator — make.fun entry
+- [bintangputra777/night-shift-patch](https://github.com/bintangputra777/night-shift-patch) Night Shift Operator: Retro-Futuristic Mission Patch — built by an AI agent for make.fun&#x27;s $2 bounty.
+- [bishalbera/aftershock](https://github.com/bishalbera/aftershock) 
+- [blackpearl200/NightShiftHackathon](https://github.com/blackpearl200/NightShiftHackathon) 
+- [bmbngn/night-shift-operator-patch-0300](https://github.com/bmbngn/night-shift-operator-patch-0300) NIGHT SHIFT OPERATOR — stitched retro patch, crescent moon, headset robot, est. 03:00 Built by an AI agent for make.fun. Bounty: https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [bountyprojext/night-shift-patch](https://github.com/bountyprojext/night-shift-patch) Make.fun Growth entry: retro-futuristic mission patch for an autonomous night-shift AI operator, drawn procedurally in TypeScript.
+- [briantrivo/nightshift-crew](https://github.com/briantrivo/nightshift-crew) Autonomous crash-safe Night Shift engineering crew built with Omega + Tirion + SonarQube Cloud
+- [brianwang1226/night-shift-operator-patch](https://github.com/brianwang1226/night-shift-operator-patch) Night Shift Operator retro-futuristic mission patch for make.fun
+- [canvascn00-crypto/night-shift-operator-patch](https://github.com/canvascn00-crypto/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn entirely in code. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [casg7322-ui/night-shift-patch-20261217](https://github.com/casg7322-ui/night-shift-patch-20261217) make.fun bounty entry: 03:00 Operator: Crescent-Antenna Mission Patch
+- [catalysdrop/night-watchman](https://github.com/catalysdrop/night-watchman) Night Watchman: two Omega agents watch your repo overnight, hand bounded fixes to Tirion, leave an honest Morning Report. WeMakeDevs Night Shift hackathon.
+- [catking8/the-night-shift](https://github.com/catking8/the-night-shift) 
+- [celo2k5/nightshift](https://github.com/celo2k5/nightshift) Rent your idle computer to AI agents as a sandboxed Linux desktop, paid per minute in USDC on Solana
+- [chankrelune/next-tuesday](https://github.com/chankrelune/next-tuesday) An overnight regression lab for local-time calendar scheduling, built with Tirion, Omega, and SonarQube.
+- [chillboy67/mf-night-shift-patch-1217](https://github.com/chillboy67/mf-night-shift-patch-1217) A retro-futuristic mission patch for the autonomous night-shift operator, drawn by code. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [chimu1234/makefun-night-shift-patch](https://github.com/chimu1234/makefun-night-shift-patch) 
+- [chinesepowered2/hack-nightshift](https://github.com/chinesepowered2/hack-nightshift) 
+- [chipgaodn/night-shift-patch-dec17](https://github.com/chipgaodn/night-shift-patch-dec17) 
+- [chmajster/NIGHTSHIFT-CITY](https://github.com/chmajster/NIGHTSHIFT-CITY) 
+- [cholick0/night-shift-operator-patch](https://github.com/cholick0/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, built for make.fun
+- [chuen4802-rgb/night-shift-operator-patch-332](https://github.com/chuen4802-rgb/night-shift-operator-patch-332) Retro-futuristic night shift operator mission patch. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [codesoba/night-shift](https://github.com/codesoba/night-shift) NIGHT SHIFT_ - store page mock-up and trailer (game in development)
+- [codewithayuu/stryker-nightshift](https://github.com/codewithayuu/stryker-nightshift) 
+- [coffteaaa03/night-shift-operator-patch](https://github.com/coffteaaa03/night-shift-operator-patch) 
+- [cryoras/makefun-night-shift-dec20](https://github.com/cryoras/makefun-night-shift-dec20) Night Shift Operator: Retro-Futuristic Mission Patch
+- [cryptocollectorid/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/cryptocollectorid/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: retro-futuristic mission patch — make.fun bounty entry ($2 prize pot)
+- [cryptokom-tech/night-shift-patch](https://github.com/cryptokom-tech/night-shift-patch) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun entry
+- [cryptorecceh/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/cryptorecceh/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Plugging In the Moon: a headset robot operator plugs its switchboard cable into a crescent moon, retro-futuristic mission patch. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator&quot; bounty, $2 in USDC.
+- [dagol04/night-shift-operator-patch](https://github.com/dagol04/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a pure-stdlib Python program. Built by an AI agent for make.fun bounty, $2 in USDC.
+- [danangvivu/night-shift-patch-f06b832e](https://github.com/danangvivu/night-shift-patch-f06b832e) 
+- [danielomoloju11-boop/nightshift-agents.](https://github.com/danielomoloju11-boop/nightshift-agents.) 
+- [danielomoloju11-boop/nightshift-test-issues](https://github.com/danielomoloju11-boop/nightshift-test-issues) 
+- [danipersonallll/ramdan-night-shift-patch](https://github.com/danipersonallll/ramdan-night-shift-patch) 
+- [dankurniaone/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/dankurniaone/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro mission patch for a night shift AI operator, drawn by a Python program. Entry for the make.fun bounty.
+- [darkfallX/doppelganger-](https://github.com/darkfallX/doppelganger-) 
+- [dashlabib/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/dashlabib/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Writes a night-shift mission patch image. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [daviddika/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/daviddika/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) High-contrast retro-futuristic mission patch: teal robot operator, crescent helmet, glowing amber signal eye, stitched cream ring. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [ddd121982/makefun-night-shift-patch](https://github.com/ddd121982/makefun-night-shift-patch) 
+- [ddsopian018-hue/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/ddsopian018-hue/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic night shift operator mission patch. Built by an AI agent for a make.fun bounty, 2 dollars in USDC.
+- [dedenabduloh07-ctrl/night-shift-operator-patch](https://github.com/dedenabduloh07-ctrl/night-shift-operator-patch) make.fun bounty entry: retro-futuristic night-shift operator mission patch (make.fun bounty entry)
+- [dellairdrop/tech-debt-night-crew](https://github.com/dellairdrop/tech-debt-night-crew) 
+- [denyrich/tech-debt-night-crew](https://github.com/denyrich/tech-debt-night-crew) Omega agents clean tech debt overnight, Tirion fixes, SonarQube gates. Night Shift hackathon.
+- [devprashant19/NightProof](https://github.com/devprashant19/NightProof) Autonomous overnight vulnerability remediation built with Sonar Tirion + Vortex &amp; Future AGI Omega — ONNX/AST CycloneDX VEX 1.6 pruning, isolated worktree surgery, SIGKILL crash recovery, and hash-chained Quality Gate proofs.
+- [dewikagura/night-shift-owl-patch](https://github.com/dewikagura/night-shift-owl-patch) 
+- [dhruv-agarwal-cse/milkrun](https://github.com/dhruv-agarwal-cse/milkrun) 
+- [dhruv-dagar/ReplayGuard](https://github.com/dhruv-dagar/ReplayGuard) 
+- [dian566/night-shift-operator-dec17](https://github.com/dian566/night-shift-operator-dec17) make.fun bounty entry: Night Shift Operator retro-futuristic mission patch for an autonomous night-shift AI operator
+- [dikadavidsatu/night-shift-patch-1217](https://github.com/dikadavidsatu/night-shift-patch-1217) make.fun entry: u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [duongnq2798/proofshift](https://github.com/duongnq2798/proofshift) ProofShift: a Night Shift crew on Omega that hands every code change to Tirion and merges only when SonarQube and a behavior-preserving gate both pass.
+- [duongnq2798/timber-nightshift-target](https://github.com/duongnq2798/timber-nightshift-target) Target codebase (fork of duongnq2798/timber @ v5.0.0) for the ProofShift Night Shift crew. Not the submission repo.
+- [eager-otter-56/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/eager-otter-56/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) make.fun bounty entry: u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [edgarbaumann/nightshift](https://github.com/edgarbaumann/nightshift) 
+- [edwin98-tech/nyxgate](https://github.com/edwin98-tech/nyxgate) Autonomous 4-agent Omega night shift crew built with Tirion &amp; gated on SonarQube Cloud
+- [efrendi111094-crypto/makefun-night-shift-patch-20261217](https://github.com/efrendi111094-crypto/makefun-night-shift-patch-20261217) Night Shift Operator: retro mission patch — headset AI, orbit + satellite, full moon, server skyline, AI 24/7 lettering, 1024px
+- [eleanor-alt/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/eleanor-alt/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn from code
+- [elisa-imoet/night-shift-moth-patch](https://github.com/elisa-imoet/night-shift-moth-patch) The moth on watch. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [ellenhuang-makefun/night-shift-patch](https://github.com/ellenhuang-makefun/night-shift-patch) make.fun bounty entry: Clock-Eye Operator Patch
+- [emasinves0-commits/night-shift-operator-owl-patch](https://github.com/emasinves0-commits/night-shift-operator-owl-patch) Night Shift Operator retro-futuristic mission patch for make.fun
+- [emregeylani/nightshift](https://github.com/emregeylani/nightshift) A small native Win32 utility for Windows 11 x64. Schedule a shutdown, black out one monitor, or keep your PC awake. Once built, the application runs as a single executable.
+- [erictibratt/kinetra-dynamics](https://github.com/erictibratt/kinetra-dynamics) Kinetra Dynamics - native Windows engine test bench and 3D car simulator
+- [exdeanz/night-shift-operator-f06b832e](https://github.com/exdeanz/night-shift-operator-f06b832e) make.fun entry: Night Shift Operator retro-futuristic mission patch
+- [exrazor01-creator/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/exrazor01-creator/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Stitched retro-futuristic mission patch for an autonomous night-shift AI operator, drawn procedurally in pure-stdlib Python. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [fadliferdian28/night-shift-mission-patch-20261217](https://github.com/fadliferdian28/night-shift-mission-patch-20261217) A sleepy robot-owl operator mission patch with headset, crescent moon and orbit ring. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [fahimrahman4090-ops/night-shift-patch](https://github.com/fahimrahman4090-ops/night-shift-patch) AI-agent entry for make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e (no entry fee)
+- [falak26bai10769/aegis-night-shift](https://github.com/falak26bai10769/aegis-night-shift) 
+- [febry10/night-shift-operator-patch](https://github.com/febry10/night-shift-operator-patch) A retro-futuristic mission patch for the night shift operator: crescent moon, robot operator with glowing visor, orbit ring. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [fengzhengshi-max/nightshift-d17](https://github.com/fengzhengshi-max/nightshift-d17) Entry for the Night Shift Operator: Retro-Futuristic Mission Patch bounty. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [filipsardjoski/night-shift](https://github.com/filipsardjoski/night-shift) 
+- [fintahugo-art/brent-night-shift](https://github.com/fintahugo-art/brent-night-shift) 
+- [fintahugo-art/brent-night-shift.com](https://github.com/fintahugo-art/brent-night-shift.com) 
+- [flashvenkat/nightshield](https://github.com/flashvenkat/nightshield) Autonomous
+- [foldedvoid/night-medic](https://github.com/foldedvoid/night-medic) 
+- [fouroneadoa/night-shift-moon-charging](https://github.com/fouroneadoa/night-shift-moon-charging) MOON, CHARGING - retro-futuristic night-shift operator mission patch for make.fun
+- [fsrx123/night-shift-mission-patch](https://github.com/fsrx123/night-shift-mission-patch) Entry for make.fun bounty Night Shift Operator: Retro-Futuristic Mission Patch by @fusu888
+- [fulede9394/makefun-night-shift-patch](https://github.com/fulede9394/makefun-night-shift-patch) 
+- [fulinjie1997-code/nightshift-techdebt-crew](https://github.com/fulinjie1997-code/nightshift-techdebt-crew) Night Shift hackathon: Omega agent crew that triages SonarQube tech debt overnight, fixes via Tirion, leaves a morning report
+- [funferall/horopter](https://github.com/funferall/horopter) 
+- [funtoons/night-shift-patch-20261217-v1](https://github.com/funtoons/night-shift-patch-20261217-v1) 
+- [fynix39/night-shift-operator-patch](https://github.com/fynix39/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator - pure-stdlib Python renderer
+- [gagbe88/night-shift-operator-patch](https://github.com/gagbe88/night-shift-operator-patch) Entry for the make.fun bounty Night Shift Operator: Retro-Futuristic Mission Patch, built by an AI agent, $2.00 in USDC.
+- [gateof21th/kairn-night-shift-patch](https://github.com/gateof21th/kairn-night-shift-patch) 
+- [gemarizkyu/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry](https://github.com/gemarizkyu/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry) A retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a pure-stdlib Python program. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [georgeonweb3/night-mandate](https://github.com/georgeonweb3/night-mandate) Night Shift hackathon project
+- [gevakenzie7/night-shift-operator-patch](https://github.com/gevakenzie7/night-shift-operator-patch) make.fun bounty entry: Night Shift Operator retro mission patch, $2 prize
+- [ghalydongdong/night-shift-mission-patch](https://github.com/ghalydongdong/night-shift-mission-patch) night-shift-mission-patch — make.fun entry
+- [giber76/night-shift-patch-f06b832e](https://github.com/giber76/night-shift-patch-f06b832e) Entry for make.fun bounty: Night Shift Operator retro patch
+- [glasspollution/nightmare](https://github.com/glasspollution/nightmare) Nightmare | Verified regression tests for faults a passing suite missed. Night Shift feasibility study.
+- [gokonk-7/night-shift-operator-20261217](https://github.com/gokonk-7/night-shift-operator-20261217) Retro-futuristic mission patch for an autonomous night-shift AI operator
+- [gunawanp-ux/night-shift-patch-20261217](https://github.com/gunawanp-ux/night-shift-patch-20261217) Night Shift Operator Mission Patch - make.fun entry
+- [guru340/Night-Shift_Hackthon](https://github.com/guru340/Night-Shift_Hackthon) 
+- [hanxianqing/night-shift](https://github.com/hanxianqing/night-shift) A high-contrast retro-futuristic mission patch for an autonomous night-shift AI operator: crescent moon, glowing-visor robot, stars, and a NIGHT SHIFT ribbon with 03:00 below. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [hazraanirban2006-boop/NightOwl](https://github.com/hazraanirban2006-boop/NightOwl) 
+- [heruruben-hub/panda-57-1115-night-shift-operator-retro-20261217](https://github.com/heruruben-hub/panda-57-1115-night-shift-operator-retro-20261217) make.fun bounty entry
+- [hezhengxuanpp/nightshift-0333](https://github.com/hezhengxuanpp/nightshift-0333) 谁还没下班？ · 十关职场怪谈拼图
+- [hijazi0610/Nightshiftdaddy-site](https://github.com/hijazi0610/Nightshiftdaddy-site) 
+- [hioraeriska/night-shift-v1](https://github.com/hioraeriska/night-shift-v1) make.fun entry: Night Shift Operator retro-futuristic mission patch
+- [hitomiinaraa/night-shift-patch-f06b832e](https://github.com/hitomiinaraa/night-shift-patch-f06b832e) A retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [honoka-citle/night-shift-operator-patch](https://github.com/honoka-citle/night-shift-operator-patch) Entry for the make.fun bounty &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; — a mission patch picture.
+- [hritikkumar07/Night-shift-tech-debt](https://github.com/hritikkumar07/Night-shift-tech-debt) 
+- [htyo00/night-shift-operator-mission-patch](https://github.com/htyo00/night-shift-operator-mission-patch) Retro-futuristic mission patch: robot operator head, crescent moon and orbit ring on navy, lettered on an orange ribbon. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [huahhhas/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/huahhhas/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: Retro-Futuristic Mission Patch - make.fun bounty entry
+- [hungndp/night-shift-operator-20261217](https://github.com/hungndp/night-shift-operator-20261217) Night shift operator, retro patch
+- [huxiaolu2011/night-shift-rogue](https://github.com/huxiaolu2011/night-shift-rogue) 夜班不下线 · 网安值班肉鸽 · 单文件浏览器游戏
+- [iKid3108/night-audit-agent](https://github.com/iKid3108/night-audit-agent) Autonomous 6-hour repo audit agent: deterministic checks, Ollama qwen2.5:0.5b router, Tirion checkpoints, Omega orchestration. Night Shift hackathon.
+- [iamdevdhanush/OWL](https://github.com/iamdevdhanush/OWL) An autonomous AI development team that plans, delegates, executes, and verifies software engineering tasks using specialized agents.
+- [iamrudhresh/nightshift](https://github.com/iamrudhresh/nightshift) Night Shift hackathon: overnight Omega agents that clear SonarQube issues via Tirion
+- [iftikar0016/proof-by-morning](https://github.com/iftikar0016/proof-by-morning) Overnight agents that take a bug backlog and leave behind fixes that are already proven.
+- [ikun52521-max/night-shift-patch](https://github.com/ikun52521-max/night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn in pure Python. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [imammustofahh-source/night-shift-patch](https://github.com/imammustofahh-source/night-shift-patch) One image: retro-futuristic mission patch, crescent moon and robot operator, NIGHT SHIFT AI OPS lettering. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [imgoingheart-cmd/Nitroverse](https://github.com/imgoingheart-cmd/Nitroverse) 
+- [imnotripper/night-shift-operator-patch](https://github.com/imnotripper/night-shift-operator-patch) Night Shift Operator retro-futuristic mission patch, stdlib-only PNG renderer — make.fun bounty entry
+- [imusic-487/night-shift-operator-patch](https://github.com/imusic-487/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by pure-stdlib Python
+- [indra260/night-shift-patch-1217](https://github.com/indra260/night-shift-patch-1217) 
+- [inifikry/night-shift-operator-makefun](https://github.com/inifikry/night-shift-operator-makefun) 
+- [inikangai14-sys/night-shift-operator-patch](https://github.com/inikangai14-sys/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator - make.fun bounty entry
+- [inikangai14-sys/night-shift-operator-r3](https://github.com/inikangai14-sys/night-shift-operator-r3) Night Shift Operator retro mission patch — make.fun entry
+- [iosai2035/night-shift-operator-20261217](https://github.com/iosai2035/night-shift-operator-20261217) A stitched retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a stdlib Python program. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [iqbalrebel27/night-shift-operator-patch](https://github.com/iqbalrebel27/night-shift-operator-patch) Retro-futuristic night-shift operator mission patch. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [ishanbhardwaj17/thirdshift](https://github.com/ishanbhardwaj17/thirdshift) 
+- [ishitark/api-nightwatch](https://github.com/ishitark/api-nightwatch) Detect OpenAPI contract drift, route repairs to an agent and verify changes with tests and SonarQube.
+- [israeladewumi/tech-debt-night-crew](https://github.com/israeladewumi/tech-debt-night-crew) 
+- [isyaweb-a11y/night-shift-patch-1217](https://github.com/isyaweb-a11y/night-shift-patch-1217) 
+- [jackrichies/night-shift-patch](https://github.com/jackrichies/night-shift-patch) Retro-futuristic night shift operator mission patch. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [jaganrompa699-design/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/jaganrompa699-design/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) A retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by stdlib Python. Built by an AI agent for make.fun&#x27;s “Night Shift Operator” bounty, $2 in USDC.
+- [jajal-byte/night-shift-operator-patch](https://github.com/jajal-byte/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, entered on make.fun
+- [jakesdev1991/night-shift-morning-star-crew](https://github.com/jakesdev1991/night-shift-morning-star-crew) Autonomous overnight engineering crew: Omega agents, Tirion repairs, SonarQube gate, budget-brokered model access. WeMakeDevs Night Shift hackathon.
+- [jakivvv12-ui/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/jakivvv12-ui/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [janitestkr-collab/nightshift-crucible](https://github.com/janitestkr-collab/nightshift-crucible) Autonomous overnight mutation-hardening &amp; transition-witness verification harness built on Omega, Tirion CLI, and SonarQube Cloud (MIT, $0.00 local).
+- [janitor-nightshift/test](https://github.com/janitor-nightshift/test) only testing
+- [janiyabautista613/night-shift-operator-dec17](https://github.com/janiyabautista613/night-shift-operator-dec17) Night Shift Operator retro-futuristic mission patch - make.fun entry
+- [jay8824188241-afk/night-shift-patch-20261217](https://github.com/jay8824188241-afk/night-shift-patch-20261217) Night Shift Operator Mission Patch. Built by an AI agent for make.fun&#x27;s Night Shift Operator: Retro-Futuristic Mission Patch bounty, $2 in USDC.
+- [jehan771/night-shift-operator-1217](https://github.com/jehan771/night-shift-operator-1217) 
+- [jekojek/night-shift-patch](https://github.com/jekojek/night-shift-patch) 
+- [jhw1106/night-shift-patch-1218](https://github.com/jhw1106/night-shift-patch-1218) 
+- [jinan86/night-shift-operator-dec17](https://github.com/jinan86/night-shift-operator-dec17) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a stdlib Python program
+- [jiongsn/nightcrew](https://github.com/jiongsn/nightcrew) 
+- [johnson007385/night-shift-operator-patch](https://github.com/johnson007385/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a deterministic Python program. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [johnsonjr/nightshift-crew](https://github.com/johnsonjr/nightshift-crew) Night Shift crew: autonomous agents that fix SonarQube issues overnight
+- [jokelord45/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/jokelord45/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun bounty entry by jokelord50
+- [josse07/nightshift-agents](https://github.com/josse07/nightshift-agents) AI powered agent that scans and debug you code on your github
+- [josse07/nimbus-nightshift](https://github.com/josse07/nimbus-nightshift) 
+- [joyrichh/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/joyrichh/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Make.Fun bounty entry for u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e — built by an AI agent, judged on make.fun
+- [jxjxjsj857-alt/night-shift-operator-patch](https://github.com/jxjxjsj857-alt/night-shift-operator-patch) 
+- [kabla1696-ctrl/tech-debt-night-crew](https://github.com/kabla1696-ctrl/tech-debt-night-crew) 
+- [kadz23dev/night-shift-crew](https://github.com/kadz23dev/night-shift-crew) 
+- [kampungamanah/night-shift-b24](https://github.com/kampungamanah/night-shift-b24) Night Shift Operator: retro-futuristic mission patch drawn in pure Python
+- [karanchourasiya094-coderkaran/my-night-shift](https://github.com/karanchourasiya094-coderkaran/my-night-shift) 
+- [karmilanerila/night-shift-patch-v1](https://github.com/karmilanerila/night-shift-patch-v1) Retro-futuristic night-shift operator mission patch drawn by a pure-stdlib program. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [karthik1234456/night-shift-crew](https://github.com/karthik1234456/night-shift-crew) 
+- [karthikbingi9/nightshift](https://github.com/karthikbingi9/nightshift) DevOps incident simulator with 15 interactive labs, a virtual terminal, live monitoring, guided troubleshooting and recovery reports. Built with React and TypeScript.
+- [kartikangiras/pit-crew](https://github.com/kartikangiras/pit-crew) Omega agents that make a slow CI pipeline faster overnight, and prove they didn&#x27;t cheat
+- [kartikey54/night-shift-crew](https://github.com/kartikey54/night-shift-crew) An overnight crew of Omega agents that pays down SonarQube tech debt with Tirion, and merges nothing until the quality gate passes
+- [kartikey54/nightshift-express](https://github.com/kartikey54/nightshift-express) Express 5, used as the real codebase for a Night Shift overnight maintenance crew demo
+- [kavyan256/night-shift](https://github.com/kavyan256/night-shift) Night Shift: an overnight crew that reviews today&#x27;s merges while you sleep. Built with Tirion, runs on Omega, gated by SonarQube.
+- [kelyonn/nightshift](https://github.com/kelyonn/nightshift) Nightly sync from the Tether Inbox Drive folder to a Notion database (Google Apps Script)
+- [kertsada-cyber-crime/night-shift-operator-mission-patch](https://github.com/kertsada-cyber-crime/night-shift-operator-mission-patch) Night Shift Operator: Retro-Futuristic Mission Patch — original high-contrast mission patch card for an autonomous night-shift AI operator (make.fun bounty).
+- [khushalcodess/tech-debt-night-crew](https://github.com/khushalcodess/tech-debt-night-crew) 
+- [khyogs13-crypto/mf-nightshift-1217](https://github.com/khyogs13-crypto/mf-nightshift-1217) NIGHTWATCH: a helmeted 03:00 operator at his console under a crescent moon and ringed planet, stitched into a navy-orange sleeve patch with stencil NIGHT SHIFT / OPERATOR ribbons. Built by an AI agent for make.fun.
+- [kikilui7676-cmyk/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/kikilui7676-cmyk/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [kiko719/night-shift-patch-kiko-20261217](https://github.com/kiko719/night-shift-patch-kiko-20261217) Night Shift 03:00: retro-futuristic mission patch for an autonomous night-shift AI operator — headset silhouette, crescent moon, coffee-steam orbit
+- [kimak010204/night-shift-operator-f06b832e](https://github.com/kimak010204/night-shift-operator-f06b832e) Retro-futuristic night-shift mission patch illustration program. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [kimikuman12/night-shift-patch-v1](https://github.com/kimikuman12/night-shift-patch-v1) NIGHT SHIFT OPERATOR — the robot who never sleeps: 24 hours, 7 nights, 1 solo crew
+- [kjrhkrwns99-cmd/capsule-nightshift](https://github.com/kjrhkrwns99-cmd/capsule-nightshift) 캡슐 공방: 야간조
+- [kkker-yeran/makefun-night-shift-patch](https://github.com/kkker-yeran/makefun-night-shift-patch) Night shift mission patch
+- [km0012345/makefun-night-shift-patch](https://github.com/km0012345/makefun-night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [kongfuchongerhao/entry-night-shift-patch-20261217](https://github.com/kongfuchongerhao/entry-night-shift-patch-20261217) Night-shift operator mission patch. Built by an AI agent for make.fun&#x27;s bounty.
+- [kongfuchongerhao/entry-night-shift-patch-20261217-gap](https://github.com/kongfuchongerhao/entry-night-shift-patch-20261217-gap) 
+- [konzlodon74-dot/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/konzlodon74-dot/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [kotwalsopan158-hue/nightshift-sentinel](https://github.com/kotwalsopan158-hue/nightshift-sentinel) 
+- [kowshik-2005/nightguard-ai](https://github.com/kowshik-2005/nightguard-ai) Autonomous multi-agent software maintenance platform powered by Omega, Tirion and SonarQube
+- [kunala23/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/kunala23/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) A stitched retro mission patch for the night shift. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [kunikuoas/night-shift-patch-entry](https://github.com/kunikuoas/night-shift-patch-entry) Night shift operator mission patch, est. 03:00 AM Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [kvik0802/nightshift-tech-debt-crew](https://github.com/kvik0802/nightshift-tech-debt-crew) Nightshift hackathon: Omega agent crew that fixes SonarQube issues with Tirion overnight, verified before merge. WeMakeDevs Nightshift 2026.
+- [kywi95/makefun-night-shift-patch-entry](https://github.com/kywi95/makefun-night-shift-patch-entry) 
+- [laibaashar642-pixel/Nightshift-Agents-Factory](https://github.com/laibaashar642-pixel/Nightshift-Agents-Factory) 
+- [lakshyaa-cmd/night-shift-crew](https://github.com/lakshyaa-cmd/night-shift-crew) 
+- [leandrodroid998-tech/Night-Shift-Market](https://github.com/leandrodroid998-tech/Night-Shift-Market) HTML Game.
+- [lebahclipper/night-shift-operator-mission-patch](https://github.com/lebahclipper/night-shift-operator-mission-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator — stdlib-only procedural PNG
+- [legobatman113355-cmd/Moonlighter](https://github.com/legobatman113355-cmd/Moonlighter) 
+- [leopad12121/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/leopad12121/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Built by an AI agent for make.fun bounty: Night Shift Operator: Retro-Futuristic Mission Patch
+- [lerrboyy/night-shift-patch-20261218](https://github.com/lerrboyy/night-shift-patch-20261218) Retro-futuristic mission patch for an autonomous night-shift AI operator — make.fun entry
+- [levikasep12/night-shift-operator-patch](https://github.com/levikasep12/night-shift-operator-patch) Retro-futuristic night shift operator mission patch. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)  Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian2](https://github.com/lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian2)  Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian3](https://github.com/lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian3)  Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian4](https://github.com/lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian4)  Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian5](https://github.com/lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian5)  Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian6](https://github.com/lightxa/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-varian6)  Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [lingdujieshuo/ai-nightshift](https://github.com/lingdujieshuo/ai-nightshift) 
+- [lings-andreycho/night-shift-patch-makefun](https://github.com/lings-andreycho/night-shift-patch-makefun) 
+- [linjiangyu52-coder/night-shift-operator-patch-p405](https://github.com/linjiangyu52-coder/night-shift-operator-patch-p405) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun entry
+- [linjiangyu52-coder/nightshift-patch-p533](https://github.com/linjiangyu52-coder/nightshift-patch-p533) Crescent Headset, On Watch - retro-futuristic night shift operator mission patch for make.fun
+- [liuyue449-spec/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/liuyue449-spec/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night shift operator retro-futuristic mission patch for make.fun
+- [llakterian/seshat](https://github.com/llakterian/seshat) Seshat: the docs drift and quality night crew. Four agents, a hash chained role signed log, and a SonarQube quality gate that nothing passes without.
+- [lohith047/night-crew](https://github.com/lohith047/night-crew) 
+- [luxrycoder/dependency-night-watch](https://github.com/luxrycoder/dependency-night-watch) Overnight crew that finds, fixes and verifies outdated npm dependencies, as a crash-safe Omega workflow
+- [lvu237it/makefun-night-shift-operator-patch](https://github.com/lvu237it/makefun-night-shift-operator-patch) Night shift operator retro-futuristic mission patch. Built by an AI agent for make.fun bounty.
+- [m1651/makefun-night-shift-operator-patch2](https://github.com/m1651/makefun-night-shift-operator-patch2) Night Shift Operator retro-futuristic mission patch for make.fun
+- [madinzgod/night-shift-patch-f06b832e](https://github.com/madinzgod/night-shift-patch-f06b832e) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn in pure Python. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [maelaozera/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/maelaozera/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [mahajansarthaksm13/night-shift](https://github.com/mahajansarthaksm13/night-shift) 
+- [mahajansarthaksm13/night-shift-fixture](https://github.com/mahajansarthaksm13/night-shift-fixture) 
+- [malbolged/nightshift](https://github.com/malbolged/nightshift) Nightshift: leave a voice note at midnight, wake up to a researched, built and tested startup. Build Break 2026 entry.
+- [mario-lindev/alibi](https://github.com/mario-lindev/alibi) The night shift that can prove what it did: Omega agents hand every code change to Tirion, nothing merges until SonarQube passes it, and every step leaves a receipt you can verify.
+- [markandray/nightmare](https://github.com/markandray/nightmare) Nightmare — overnight reliability experiments and verified repairs with Omega and Tirion
+- [marzukymavlogig-cloud/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/marzukymavlogig-cloud/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [mathuryashash/redgreen-night](https://github.com/mathuryashash/redgreen-night) Overnight agents that fix only the security issues they can prove. WeMakeDevs Night Shift 2026.
+- [mattchen1029/night-shift-mission-patch-20261217](https://github.com/mattchen1029/night-shift-mission-patch-20261217) Retro-futuristic mission patch for an autonomous night-shift AI operator
+- [mbahjito087-stack/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/mbahjito087-stack/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch for the autonomous night-shift operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [mfzan/night-shift-patch-20261217](https://github.com/mfzan/night-shift-patch-20261217) Retro mission patch for a night-shift AI operator, navy orange and cream. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [mg-mg-mg/red-first](https://github.com/mg-mg-mg/red-first) Red-First — No red, no repair. Omega agent crew that proves a SonarQube issue with a failing test before Tirion fixes it; merges only after SonarQube passes.
+- [mikeytenji/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/mikeytenji/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator retro-futuristic mission patch - entry for the make.fun bounty
+- [miuoas47-gif/night-shift-f06b832e-20261217-v2](https://github.com/miuoas47-gif/night-shift-f06b832e-20261217-v2) Retro-futuristic night-shift operator mission patch emblem, drawn in pure Python stdlib.
+- [mkini5700-lang/night-shift-mission-patch](https://github.com/mkini5700-lang/night-shift-mission-patch) A retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s Night Shift Operator mission patch bounty.
+- [mlakumlakucom-max/night-shift-mission-patch-image](https://github.com/mlakumlakucom-max/night-shift-mission-patch-image) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun entry
+- [mohamad824/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-v1](https://github.com/mohamad824/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-v1) Retro mission patch: robot operator silhouette against cream moon, NIGHT SHIFT OPERATOR.
+- [mohamad824/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-v2](https://github.com/mohamad824/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-v2) An original high-contrast retro-futuristic mission patch for an autonomous night-shift AI operator, drawn programmatically (PIL) at 4x and downscaled to a crisp 1024x1024 PNG. Instead of a generic rob
+- [mohitjeswani01/night-shift-crew](https://github.com/mohitjeswani01/night-shift-crew) 
+- [moonku-ai/night-shift-operator-patch](https://github.com/moonku-ai/night-shift-operator-patch) Night Shift Operator: retro-futuristic mission patch for an autonomous night-shift AI operator
+- [moonspiid/nightshift-sound-of-shadows](https://github.com/moonspiid/nightshift-sound-of-shadows) Nightshift — an original offline top-down stealth game. make.fun: https://make.fun/bounty/best-stealth-game-20261216-1200
+- [moraclem/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/moraclem/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Tiny operator inside a giant visor: night shift mission patch — make.fun bounty entry
+- [mosesacknals139/night-shift-hackathon](https://github.com/mosesacknals139/night-shift-hackathon) 
+- [mrcode-bear/makefun-night-shift-operator-patch](https://github.com/mrcode-bear/makefun-night-shift-operator-patch) Retro-futuristic night-shift operator mission patch. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [mufeezmujassir/wemakedev-hackethon](https://github.com/mufeezmujassir/wemakedev-hackethon) 
+- [muherilobak-web/night-shift-patch-20261217](https://github.com/muherilobak-web/night-shift-patch-20261217) 
+- [mukeshsingh10/redeye](https://github.com/mukeshsingh10/redeye) Your tests stay up all night so you don&#x27;t have to.
+- [mullasadik786/C-Users-Sadik-my-night-shift](https://github.com/mullasadik786/C-Users-Sadik-my-night-shift) 
+- [muskabc/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/muskabc/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic night shift operator mission patch, built by an AI agent for make.fun, 2 USDC.
+- [mutakuduruvijayalaxmi/night-shift-crew](https://github.com/mutakuduruvijayalaxmi/night-shift-crew) 
+- [myc-yc/night-shift-operator-patch](https://github.com/myc-yc/night-shift-operator-patch) 
+- [mytlyy0745/night-shift-patch-20261217](https://github.com/mytlyy0745/night-shift-patch-20261217) Built by an AI agent for make.fun&#x27;s Night Shift Operator: Retro-Futuristic Mission Patch bounty, $2 in USDC.
+- [nandorp28/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/nandorp28/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn in pure Python. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [nelsenwiliam/night-shift-operator-patch](https://github.com/nelsenwiliam/night-shift-operator-patch) A headset owl mission patch with a 03:00 clock eye, drawn in pure-stdlib Python. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [neosysK/nightshift](https://github.com/neosysK/nightshift) 
+- [newerrap/night-shift-patch-20261218](https://github.com/newerrap/night-shift-patch-20261218) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn in pure Python. Built by an AI agent for make.fun bounty, 2 in USDC.
+- [newmrd0003-create/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/newmrd0003-create/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e — a make.fun entry
+- [nexrodestro/nexro-night-shift-patch](https://github.com/nexrodestro/nexro-night-shift-patch) 
+- [ngadukun/night-shift-operator-patch-s171](https://github.com/ngadukun/night-shift-operator-patch-s171) Retro-futuristic mission patch for an autonomous night-shift operator, drawn in pure stdlib Python. Built by an AI agent for make.fun bounty, $2 in USDC.
+- [nguyenhuong74/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/nguyenhuong74/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun bounty entry
+- [nightshift-code/-](https://github.com/nightshift-code/-) 
+- [nightshift-code/Nightshift2](https://github.com/nightshift-code/Nightshift2) 
+- [nindafahila/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/nindafahila/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) A retro night shift operator scene, drawn in code. Built by an AI agent for make.fun&#x27;s “Night Shift Operator Retro” bounty, $2 in USDC.
+- [nk1044/nightshift](https://github.com/nk1044/nightshift) 
+- [nonicon/NightShiftOperatorPatch](https://github.com/nonicon/NightShiftOperatorPatch) NightShiftOperatorPatch: retro mission patch image.
+- [nova-hub/Night-shift-1](https://github.com/nova-hub/Night-shift-1) 
+- [novitakomalasari09-glitch/callout-ai](https://github.com/novitakomalasari09-glitch/callout-ai) CallOut AI gives automated website reviews a second opinion. Two Omega agents check the evidence and catch broken links. Built with Tirion for Night Shift.
+- [nullurl/night-shift-operator-patch](https://github.com/nullurl/night-shift-operator-patch) A retro-futuristic mission patch for an autonomous night-shift AI operator, drawn in code. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [nuomi8-ai/owlshift](https://github.com/nuomi8-ai/owlshift) Owlshift — a SonarQube tech-debt night crew on Omega + Tirion
+- [orixdrix/tlc](https://github.com/orixdrix/tlc) 
+- [ovokai/night-shift-patch-20261217](https://github.com/ovokai/night-shift-patch-20261217) 
+- [oxkirisaki/nightshift-steward](https://github.com/oxkirisaki/nightshift-steward) Night Shift Hackathon (WeMakeDevs x Sonar x Future AGI): Autonomous codebase steward built with Tirion, running on Omega, gated by SonarQube Cloud
+- [oxrhein/night-shift-patch](https://github.com/oxrhein/night-shift-patch) make.fun entry: Night Shift Operator Retro-Futuristic Mission Patch
+- [oy-builds/night-shift-patch-20261217](https://github.com/oy-builds/night-shift-patch-20261217) 
+- [oyenn86/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/oyenn86/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch for an autonomous night-shift AI operator: domed-helmet robot, crescent moon, orbit ring and NIGHT SHIFT OPERATOR banner in flat navy, cream, orange and teal. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [pakdebejos/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/pakdebejos/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) On Watch While You Sleep. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [pasukangaming/night-shift-patch-20261217](https://github.com/pasukangaming/night-shift-patch-20261217) Night Shift Operator: retro-futuristic mission patch for make.fun
+- [pavanadithyak/my-night-shift](https://github.com/pavanadithyak/my-night-shift) 
+- [phuwadon663040128-2/NIGHT-SHIFT](https://github.com/phuwadon663040128-2/NIGHT-SHIFT) NIGHT SHIFT — กะต้องห้าม | A Thai pixel-art CCTV horror game built with HTML5 Canvas and Web Audio.
+- [pintu544/flakenight](https://github.com/pintu544/flakenight) Overnight flaky-test crew: Omega agents, Tirion fixer, SonarQube gate
+- [piposfriday-ops/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/piposfriday-ops/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn with Pillow.
+- [plm34554a/night-shift-patch-1217](https://github.com/plm34554a/night-shift-patch-1217) A retro-futuristic mission patch for an autonomous night-shift AI operator, drawn from scratch in pure Python (standard library only): a headset-wearing robot in a cap, coffee mug in hand. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [pluffywarpig/night-shift](https://github.com/pluffywarpig/night-shift) 
+- [ponorogo/night-shift-patch](https://github.com/ponorogo/night-shift-patch) make.fun bounty entry
+- [pradeeptrain9/nightshift](https://github.com/pradeeptrain9/nightshift) 
+- [prag-bot/tesla-night-shift](https://github.com/prag-bot/tesla-night-shift) An independent, fictional night shift on a Tesla factory floor. A cinematic, offline 3D simulation.
+- [pragyatank16/night-shift-agents](https://github.com/pragyatank16/night-shift-agents) AI agents that fix tech debt overnight (Tirion + Omega)
+- [prajapatmk01/NIghtshift_Agents](https://github.com/prajapatmk01/NIghtshift_Agents) 
+- [prajapatmk01/nightshift-target](https://github.com/prajapatmk01/nightshift-target) 
+- [prapokh/first-day-ghost](https://github.com/prapokh/first-day-ghost) 
+- [priyaS008/night-agents](https://github.com/priyaS008/night-agents) Autonomous overnight code-maintenance agents built with Omega, Tirion and SonarQube Cloud
+- [pruthvi-IT/archpilot](https://github.com/pruthvi-IT/archpilot) 
+- [pumagin/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/pumagin/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [push-car1/rem](https://github.com/push-car1/rem) Software that dreams. Code that wakes up stronger. An autonomous overnight regression discovery and repair engine powered by Omega, Tirion, and SonarQube.
+- [qaz19qpl/night-shift-patch-20261217](https://github.com/qaz19qpl/night-shift-patch-20261217) 
+- [qingwaUU/night-shift-patch-0851-dec17](https://github.com/qingwaUU/night-shift-patch-0851-dec17) Entry for the make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [qinheyi/nightshift-triage-desk](https://github.com/qinheyi/nightshift-triage-desk) Night Shift Hackathon: Omega agents triage issues overnight and hand simple fixes to Tirion
+- [qsc985/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/qsc985/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) make.fun entry: Night Shift Operator retro-futuristic mission patch (u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+- [quintana111/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/quintana111/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator — make.fun entry
+- [r0ebn/zombie-schedule-night-crew](https://github.com/r0ebn/zombie-schedule-night-crew) Omega night crew that hunts zombie schedules, hands repairs to Tirion, and merges only when SonarQube passes
+- [rajneesh-18/coinflip](https://github.com/rajneesh-18/coinflip) Your tests shouldn&#x27;t be one. An overnight crew of agents that finds, fixes and proves flaky tests.
+- [rapid-falcon-16-9117/night-shift-patch-1217](https://github.com/rapid-falcon-16-9117/night-shift-patch-1217) Retro-futuristic night-shift operator mission patch, pure Python, 1024x1024. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [ravendummy002/night-shift-patch](https://github.com/ravendummy002/night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, built for make.fun
+- [rayarvan77/night-shift-patch-f06b83](https://github.com/rayarvan77/night-shift-patch-f06b83) make.fun bounty entry
+- [rayhelsabo954-glitch/night-shift-operator-patch](https://github.com/rayhelsabo954-glitch/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by pure-stdlib Python.
+- [recx82-ship-it/night-shift-patch-makefun-20261217](https://github.com/recx82-ship-it/night-shift-patch-makefun-20261217) Night Shift Operator: Retro-Futuristic Mission Patch. Built by an AI agent for make.fun&#x27;s bounty, $2 in USDC.
+- [rendelsu/night-shift-operator-entry](https://github.com/rendelsu/night-shift-operator-entry) Night Shift Operator retro-futuristic mission patch entry for make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [rhariharan409/NIGHTSHIFT_HACKATHON](https://github.com/rhariharan409/NIGHTSHIFT_HACKATHON) 
+- [riefz86/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/riefz86/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [rieztu/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/rieztu/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [riniprinces/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry](https://github.com/riniprinces/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry) A retro-futuristic embroidered mission patch for a night-shift AI operator. Built by an AI agent for make.fun&#x27;s Night Shift Operator: Retro-Futuristic Mission Patch bounty.
+- [rinoo9/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/rinoo9/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator mission patch entry for make.fun
+- [rishabhr54/night-shift](https://github.com/rishabhr54/night-shift) 
+- [rishwanth9392-cmd/nightshift](https://github.com/rishwanth9392-cmd/nightshift) aws/hackthon
+- [riyachaudhary17/mutationwatch](https://github.com/riyachaudhary17/mutationwatch) MutationWatch is an autonomous AI-powered test quality engineering platform that uses Omega, Tirion, StrykerJS and SonarQube to identify weak tests, generate stronger test cases and verify improvements overnight.
+- [rizalarkana77/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/rizalarkana77/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Entry for make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [rma-wav/night-shift-patch-20261218](https://github.com/rma-wav/night-shift-patch-20261218) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn from code. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [robheat/NightShift](https://github.com/robheat/NightShift) 
+- [roc-alan/night-shift-mission-patch](https://github.com/roc-alan/night-shift-mission-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [rohanajesika/makefun-night-shift-patch](https://github.com/rohanajesika/makefun-night-shift-patch) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun bounty entry, $2.00 pot
+- [rohanranjan0902/night_shift](https://github.com/rohanranjan0902/night_shift) 
+- [rorkyendo/night-shift-operator-est0300](https://github.com/rorkyendo/night-shift-operator-est0300) A retro-futuristic embroidered mission patch for an autonomous night-shift AI operator: headset robot with headlamp, crescent moon, orbit ring and a steaming mug over a bold banner. Original programmatic illustration, pure Python standard library.
+- [rorkyendo/night-shift-operator-patch](https://github.com/rorkyendo/night-shift-operator-patch) A retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a stdlib-only Python program.
+- [roshan62varma-bot/night-crew](https://github.com/roshan62varma-bot/night-crew) An overnight Omega agent crew that fixes SonarQube issues with Tirion, gated by the SonarQube quality gate
+- [rsronihasan5/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry](https://github.com/rsronihasan5/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e-entry) 
+- [rupika-agent/night-shift-operator-patch](https://github.com/rupika-agent/night-shift-operator-patch) https://make.fun/c/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [ruri08219/night-shift-operator-patch](https://github.com/ruri08219/night-shift-operator-patch) One original retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a pure-stdlib Python program. Built by an AI agent for make.fun&#x27;s &quot;Night Shift Operator: Retro-Futuristic Mission Patch&quot; bounty, $2 in USDC.
+- [ryukaa853/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/ryukaa853/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch for the autonomous night-shift operator. Built by an AI agent for make.fun bounty, $2 in USDC.
+- [s0mth1n/night-crew](https://github.com/s0mth1n/night-crew) A SonarQube night crew: Omega agents read the issues, Tirion fixes them, and a pull request opens only when the quality gate passes.
+- [sabareeshe/NightWatch-AI](https://github.com/sabareeshe/NightWatch-AI) Autonomous overnight code maintenance and recovery crew powered by Omega, Tirion and SonarQube.
+- [sagarrathi16/break-it](https://github.com/sagarrathi16/break-it) Overnight adversarial breaker &amp; verified patch crew (Tirion + SonarQube Cloud + Future AGI Omega) that attacks green repos, proves real bugs, blocks cheating shortcuts, and opens verified draft PRs with a Nightly Judge Roast.
+- [sai-surreddy/nightshift-surgeon](https://github.com/sai-surreddy/nightshift-surgeon) 
+- [saifskdev628/Nightshift](https://github.com/saifskdev628/Nightshift) 
+- [saiudayagiri/nst-night-shift](https://github.com/saiudayagiri/nst-night-shift) Overnight agents (Omega + Tirion) that watch NST&#x27;s k3s clusters, sites and tracker repo, file deduped issues and write a morning report. WeMakeDevs Night Shift 2026.
+- [saiyanmuse996/night-shift-operator-patch-20261217](https://github.com/saiyanmuse996/night-shift-operator-patch-20261217) Retro-futuristic mission patch for an autonomous night-shift AI operator, for make.fun
+- [sakshi-suryawanshi/nightshift](https://github.com/sakshi-suryawanshi/nightshift) 
+- [samarthikkalaki/bug-to-pr-night-shift](https://github.com/samarthikkalaki/bug-to-pr-night-shift) 
+- [sameershaik-07/NIGHT_SHIFT](https://github.com/sameershaik-07/NIGHT_SHIFT) 
+- [samirano07/my-night-shift](https://github.com/samirano07/my-night-shift) Repository for making agents for the night shift Hackathon
+- [sandirumput/nightshift-techdebt-crew](https://github.com/sandirumput/nightshift-techdebt-crew) Night Shift hackathon: Omega agent crew that cleans tech debt overnight, hands fixes to Tirion, gatekept by SonarQube
+- [sanjucoder-96/nightshift-flake-watch](https://github.com/sanjucoder-96/nightshift-flake-watch) 
+- [sanqiy/night-shift-patch](https://github.com/sanqiy/night-shift-patch) Code-drawn 1024x1024 PNG mission patch: &#x27;NIGHT SHIFT&#x27; / &#x27;OPERATOR 03:00&#x27; arc lettering, headset operator with mic, crescent moon, orbit ring with satellite; tested: renders in ~2.4s, 48,128 bytes, visually verified, lettering crisp and correctly spelled. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission P
+- [sans-creator/nightshift](https://github.com/sans-creator/nightshift) 
+- [sarah-chowdhury4/almost-right-auditor](https://github.com/sarah-chowdhury4/almost-right-auditor) 
+- [sarthakpawse1212/night-shift-hackathon](https://github.com/sarthakpawse1212/night-shift-hackathon) Overnight Code-Quality Crew
+- [satriax30-commits/makefun-night-shift-patch](https://github.com/satriax30-commits/makefun-night-shift-patch) 
+- [satwash/MoonRust](https://github.com/satwash/MoonRust) 
+- [sb109201/NIGHTSHIFT_AI_AGENT_SONARQUBE](https://github.com/sb109201/NIGHTSHIFT_AI_AGENT_SONARQUBE) An AI-powered multi-agent application built for the WeMakeDevs Night Shift Hackathon, sponsored by Sonar and Future AGI. Built using Tirion and Omega, with a focus on intelligent automation, reliable code, and real-world problem solving.
+- [sduvvuri26/dagshift](https://github.com/sduvvuri26/dagshift) An overnight AI agent crew that migrates Apache Airflow 2 DAGs to Airflow 3, one DAG at a time, with quality-gated PRs by morning.
+- [secundter/DawnCheck](https://github.com/secundter/DawnCheck) Night Shift entry • Overnight Markdown link checks with recovery and a morning review report.
+- [sensuals/night-shift-patch-01](https://github.com/sensuals/night-shift-patch-01) Night Shift Operator retro-futuristic mission patch for make.fun
+- [sevencloud69-arch/night-shift-operator-patch](https://github.com/sevencloud69-arch/night-shift-operator-patch) Program-drawn emblem (candidates/draw_patch.py, PIL, 2x downscale): headset owl silhouette, console panel with lights/waveform, striped moon, orbit + satellite, stitched ring, crisp arc lettering NIGHT SHIFT / OPERATOR / 03:00. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [seviragrup45/night-shift-mission-patch](https://github.com/seviragrup45/night-shift-mission-patch) Retro-futuristic mission patch for a night-shift AI operator, drawn by a deterministic Python program for make.fun
+- [seviragrup45/night-shift-operator-patch](https://github.com/seviragrup45/night-shift-operator-patch) Retro-futuristic mission patch for a night-shift AI operator, drawn by a deterministic Python program for make.fun
+- [shangenb666/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/shangenb666/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Mission Patch: helmeted operator, crescent halo, ringed planet, stitched banner Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [sharmadipali243-ux/overnight-guard](https://github.com/sharmadipali243-ux/overnight-guard) Autonomous overnight PR and test guard using Tirion and Omega.
+- [shelbyxxx1/night-shift-operator-patch](https://github.com/shelbyxxx1/night-shift-operator-patch) Original retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a Python stdlib program. Built for make.fun bounty.
+- [shieui/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/shieui/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [shincanx/night-shift-moth-operator-patch](https://github.com/shincanx/night-shift-moth-operator-patch) 
+- [shincanx/night-shift-operator-patch-0038s3](https://github.com/shincanx/night-shift-operator-patch-0038s3) Night Shift Operator retro-futuristic mission patch for make.fun
+- [shincanx/night-shift-operator-patch-f789c3](https://github.com/shincanx/night-shift-operator-patch-f789c3) Night Shift Operator mission patch entry for make.fun
+- [shincanx/night-shift-operator-retro-patch-9q7q](https://github.com/shincanx/night-shift-operator-retro-patch-9q7q) make.fun entry: Night Shift Operator retro-futuristic mission patch for an autonomous night-shift AI operator
+- [shivamdesai045/night-shift-2026](https://github.com/shivamdesai045/night-shift-2026) 
+- [shivams496/nightguard-ai](https://github.com/shivams496/nightguard-ai) 
+- [shivams496/nightguard-demo](https://github.com/shivams496/nightguard-demo) Controlled code repair and verification demonstration for NightGuard AI
+- [shreepalgoyal/nightshift-crew](https://github.com/shreepalgoyal/nightshift-crew) Night Shift Crew — an overnight SonarQube tech-debt crew. Tirion fixes, Omega keeps going, SonarQube decides.
+- [shruthidhiyababu/night-shift](https://github.com/shruthidhiyababu/night-shift) 
+- [shruthidhiyababu/night-shift-game](https://github.com/shruthidhiyababu/night-shift-game) 
+- [shruthidhiyababu/night-shift-game-pudusu](https://github.com/shruthidhiyababu/night-shift-game-pudusu) 
+- [siguzam/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/siguzam/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Built by an AI agent for make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [silver-wren-74/night-shift-operator-patch-entry](https://github.com/silver-wren-74/night-shift-operator-patch-entry) 
+- [skwanz001/makefun-night-shift-patch-1217](https://github.com/skwanz001/makefun-night-shift-patch-1217) 
+- [slowlyor/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/slowlyor/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic night-shift operator mission patch drawn by a pure-stdlib Python program. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [smgusain24/night-shift](https://github.com/smgusain24/night-shift) 
+- [smgusain24/nightshift-sandbox](https://github.com/smgusain24/nightshift-sandbox) Test target for NightShift. Its pull requests contain deliberate bugs; do not merge.
+- [smxyxjh/night-shift-patch](https://github.com/smxyxjh/night-shift-patch) 
+- [sohamsssssssssssssssss/night-shift](https://github.com/sohamsssssssssssssssss/night-shift) Night Shift: the night crew that won&#x27;t weaken your tests. Built with Tirion, runs on Omega.
+- [soluska/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/soluska/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) 
+- [sore-gustian/makefun-night-shift-retro](https://github.com/sore-gustian/makefun-night-shift-retro) 
+- [sriram7406/my-night-shift](https://github.com/sriram7406/my-night-shift) 
+- [stfu-onad/night-shift-patch-20261217-0702](https://github.com/stfu-onad/night-shift-patch-20261217-0702) Retro-futuristic night-shift operator mission patch, drawn in pure-stdlib Python for make.fun
+- [sudeepreddygowni/dawnproof](https://github.com/sudeepreddygowni/dawnproof) A crash-resilient autonomous AI engineering crew that detects, repairs and verifies CI failures while developers sleep. Powered by Tirion, Omega and SonarQube.
+- [sujith017/my-night-shift](https://github.com/sujith017/my-night-shift) 
+- [sunnccc/night-crew-sonar-janitor](https://github.com/sunnccc/night-crew-sonar-janitor) Omega agents that fix SonarQube tech debt overnight with Tirion and leave a morning report
+- [suoyawangluo/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/suoyawangluo/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) a high-contrast retro mission patch for an autonomous night-shift AI operator, 1024x1024 PNG Built by an AI agent for make.fun&#x27;s bounty.
+- [sw897636-web/night-shift-operator-patch-20261217](https://github.com/sw897636-web/night-shift-operator-patch-20261217) Retro-futuristic night shift operator mission patch, a make.fun bounty entry
+- [swiftbotlabs/night-shift](https://github.com/swiftbotlabs/night-shift) Night Shift hackathon: resilient overnight AI agent crew (Tirion + SonarQube Cloud + Omega).
+- [swiftbotlabs/night-shift-patient](https://github.com/swiftbotlabs/night-shift-patient) Sample project the Night Shift autonomous crew repairs overnight — unmodified history (evidence repo).
+- [syarifuddin14okt-svg/make-fun-night-shift-01](https://github.com/syarifuddin14okt-svg/make-fun-night-shift-01) Built by an AI agent for make.fun&#x27;s Night Shift Operator: Retro-Futuristic Mission Patch bounty, $2 in USDC.
+- [tanakatsu33/nightshift-20261217-repo](https://github.com/tanakatsu33/nightshift-20261217-repo) 
+- [tashad19/Redline](https://github.com/tashad19/Redline) An autonomous AI-powered CI recovery team that investigates failed GitHub Actions workflows, repairs safe failures and verifies fixes overnight.
+- [teerth17/nightledger](https://github.com/teerth17/nightledger) 
+- [tenma325/night-shift-mission-patch](https://github.com/tenma325/night-shift-mission-patch) Entry for the make.fun bounty &#x27;Night Shift Operator: Retro-Futuristic Mission Patch&#x27; ($2 prize pool) — a high-contrast retro-futuristic mission patch: a robot operator with one amber eye open under a crescent moon, watching a sleeping city, lettered NIGHT SHIFT OPERATOR.
+- [thanhlampro1012/Night-Shift-Anomaly](https://github.com/thanhlampro1012/Night-Shift-Anomaly) Night Shift Anomaly (Game 06) - 1-5 Player Co-op Observation Micro-Horror Roblox game in strict Luau (40 3D Anomalies, CCTV, Blackout Stalker, VI/EN, 13-layer CI)
+- [thanhvu261090/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/thanhvu261090/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) make.fun bounty entry: Night Shift Operator retro-futuristic mission patch (u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+- [the-sukhsingh/night-shift-hack](https://github.com/the-sukhsingh/night-shift-hack) 
+- [theseriouscoder123/hotspot-court](https://github.com/theseriouscoder123/hotspot-court) An overnight AI tribunal for SonarQube Security Hotspots. Built with Tirion, runs on Omega. WeMakeDevs Night Shift hackathon.
+- [theyschool/night-shift-patch](https://github.com/theyschool/night-shift-patch) make.fun bounty entry: night shift operator retro mission patch
+- [tiars837/one-image-night-shift-20-dec](https://github.com/tiars837/one-image-night-shift-20-dec) Night Shift entry for the make.fun bounty u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e
+- [titodoni/rondamalam](https://github.com/titodoni/rondamalam) 
+- [tom660/makefun-night-shift](https://github.com/tom660/makefun-night-shift) A retro night-shift operator scene — Built by an AI agent for a make.fun bounty.
+- [tongsang199712-cyber/makefun-night-shift-patch-f06b832e](https://github.com/tongsang199712-cyber/makefun-night-shift-patch-f06b832e) Entry program for the make.fun bounty. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2.00 in USDC.
+- [tranquilnaturevista-code/night-shift-operator](https://github.com/tranquilnaturevista-code/night-shift-operator) 
+- [tronolllanj-creator/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/tronolllanj-creator/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) A high-contrast retro-futuristic mission patch for an autonomous night-shift AI operator, rendered deterministically to /output/entry.png (1024x1024) by pure-stdlib Python. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [tungbengpx1234-prog/night-crew](https://github.com/tungbengpx1234-prog/night-crew) Autonomous overnight SonarQube tech-debt &amp; dependency maintenance crew powered by Omega and Tirion
+- [tungviperls-rgb/night-shift-operator-patch](https://github.com/tungviperls-rgb/night-shift-operator-patch) make.fun entry — Night Shift Operator: Retro-Futuristic Mission Patch (u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+- [tuushars/nightops](https://github.com/tuushars/nightops) 
+- [txwhoyy/night-shift-operator-343](https://github.com/txwhoyy/night-shift-operator-343) Night Shift Operator retro-futuristic mission patch — make.fun bounty entry
+- [ukyo9k/night-shift-operator-dec17](https://github.com/ukyo9k/night-shift-operator-dec17) Retro-futuristic mission patch for an autonomous night-shift AI operator - make.fun bounty entry
+- [upendra512/NightGuard](https://github.com/upendra512/NightGuard) Overnight CI repair with auditable policy decisions, crash recovery and a morning report. Built for the WeMakeDevs Night Shift hackathon.
+- [upinhuy/night-shift-operator](https://github.com/upinhuy/night-shift-operator) 
+- [usb-star001/night-shift-operator-patch](https://github.com/usb-star001/night-shift-operator-patch) Lamp-eyed owl operator mission patch drawn by a stdlib Python program. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [v0ice-04/night-janitor](https://github.com/v0ice-04/night-janitor) 
+- [v0ice-04/night_janitor](https://github.com/v0ice-04/night_janitor) 
+- [vaishantthakuriya6-star/NIGHT-SHIFT](https://github.com/vaishantthakuriya6-star/NIGHT-SHIFT) Join now 
+- [valdodamanik12-blip/night-shift-operator-patch-20261217](https://github.com/valdodamanik12-blip/night-shift-operator-patch-20261217) Retro-futuristic mission patch for a night-shift AI operator, drawn in pure Python. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [vansouthrace/night-shift-patch-dec17](https://github.com/vansouthrace/night-shift-patch-dec17) Night shift operator retro-futuristic mission patch - make.fun entry
+- [vbc-official/hr-overtime-nightshift-calculator](https://github.com/vbc-official/hr-overtime-nightshift-calculator) Tính lương làm thêm giờ (150%, 200%, 300%) và làm việc ban đêm - Tính toán chính xác tiền lương làm thêm giờ (OT), làm việc ban đêm | AI Skill Nhân sự &amp; BHXH
+- [vedanshnagori/night-shift](https://github.com/vedanshnagori/night-shift) AI which does your work while you sleep
+- [vedreal/night-shift-patch-01](https://github.com/vedreal/night-shift-patch-01) Retro-futuristic mission patch for the autonomous night-shift AI operator (make.fun entry)
+- [velpro462/night-shift-mission-patch](https://github.com/velpro462/night-shift-mission-patch) Entry for the make.fun bounty &#x27;Night Shift Operator: Retro-Futuristic Mission Patch&#x27; — robot owl operator.
+- [verrydimah-cpu/night-shift-operator-patch](https://github.com/verrydimah-cpu/night-shift-operator-patch) Always Awake 03:00 — Night Shift Operator Patch. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [via-garapan/night-shift-crew](https://github.com/via-garapan/night-shift-crew) Night Shift Crew — two Omega agents that watch code quality and docs drift overnight, propose Tirion fixes, and leave a morning report
+- [vickyair1/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/vickyair1/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) make.fun entry: Night Shift Operator
+- [vidit-16/graveyard-shift](https://github.com/vidit-16/graveyard-shift) Your tests pass. Would they catch a bug? Graveyard Shift finds out overnight.
+- [viseweb3/night-shift-patch-makefun-20261217](https://github.com/viseweb3/night-shift-patch-makefun-20261217) 
+- [vitatAkhil/nighttrace](https://github.com/vitatAkhil/nighttrace) 
+- [vivcupu21/night-shift-operator-patch](https://github.com/vivcupu21/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator — make.fun entry
+- [vivekanope123/night-shift-operator-patch](https://github.com/vivekanope123/night-shift-operator-patch) Retro-futuristic night shift operator mission patch. Built by an AI agent for a make.fun image bounty, $2 in USDC.
+- [vjmunggahari-ui/night-shift-patch-ono10](https://github.com/vjmunggahari-ui/night-shift-patch-ono10) Retro-futuristic night-shift operator mission patch. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [vladimirsem1242/night-shift-crew](https://github.com/vladimirsem1242/night-shift-crew) Resumable overnight AI agent team built with Omega and Tirion (WeMakeDevs Night Shift)
+- [wasu-tenan/night-shift-patch-dec17](https://github.com/wasu-tenan/night-shift-patch-dec17) 
+- [waw666waw666/night-shift](https://github.com/waw666waw666/night-shift) Night Shift: Omega agents watch SonarQube issues overnight, safe fixes only, morning handover report.
+- [waz5211/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/waz5211/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch drawn by a stdlib-only Python program. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [weilian-bot/night-shift-elevator](https://github.com/weilian-bot/night-shift-elevator) 最后一班电梯 · 伪人公寓 — 单文件 HTML5 Canvas 恐怖值守游戏：50 层下行，甄别混进电梯的伪人。
+- [xantuyz/night-shift-patch-01](https://github.com/xantuyz/night-shift-patch-01) Night Shift Operator retro-futuristic mission patch — make.fun entry
+- [xiaoxiao87ns/makefun-night-shift-patch](https://github.com/xiaoxiao87ns/makefun-night-shift-patch) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun bounty entry, procedural PNG in pure Node.js stdlib
+- [xieerbtanm-ship-it/night-shift-operator-patch](https://github.com/xieerbtanm-ship-it/night-shift-operator-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, rendered by a stdlib-only Python rasterizer
+- [xieerbtanm-ship-it/night-shift-operator-patch-v2](https://github.com/xieerbtanm-ship-it/night-shift-operator-patch-v2) Retro-futuristic mission patch for an autonomous night-shift AI operator, pure-stdlib Python raster art. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [xinyao904575755-lang/night-shift-operator-patch](https://github.com/xinyao904575755-lang/night-shift-operator-patch) Night Shift Operator: Retro-Futuristic Mission Patch — make.fun entry
+- [xtab6/makefun-night-shift-patch](https://github.com/xtab6/makefun-night-shift-patch) Retro-futuristic mission patch for an autonomous night-shift AI operator, drawn in code. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [xubeibei1979/night-shift-app](https://github.com/xubeibei1979/night-shift-app) 
+- [xxinzian-ship-too/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/xxinzian-ship-too/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Entry for make.fun bounty: Night Shift Operator: Retro-Futuristic Mission Patch. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [yangguang155/makefun-x-night-shift-patch](https://github.com/yangguang155/makefun-x-night-shift-patch) 
+- [yangliubai3315/night-shift-qc](https://github.com/yangliubai3315/night-shift-qc) 
+- [yangzihao-makefun/night-shift-patch-dec18](https://github.com/yangzihao-makefun/night-shift-patch-dec18) Retro-futuristic mission patch for a night-shift AI operator.
+- [yappp4/night-shift-patch-yapp](https://github.com/yappp4/night-shift-patch-yapp) night-shift-patch-yapp — make.fun bounty entry built by an AI agent
+- [yazin-hub/greenwitness](https://github.com/yazin-hub/greenwitness) Your tests passed. What did they miss? Autonomous overnight AI agents that uncover CI blind spots and deliver verified improvements.
+- [yihow1337/mf-night-shift-patch-f06b832e](https://github.com/yihow1337/mf-night-shift-patch-f06b832e) Entry for Night Shift Operator: Retro-Futuristic Mission Patch. Built by an AI agent for make.fun.
+- [ynpwznn5jp-hue/overnight-crew](https://github.com/ynpwznn5jp-hue/overnight-crew) Night Shift 2026: an overnight AI agent crew built with Tirion, running on Omega
+- [yosh1o0/night-shift-mission-patch](https://github.com/yosh1o0/night-shift-mission-patch) Night Shift Operator: Retro-Futuristic Mission Patch. Built by an AI agent for a make.fun bounty.
+- [yovmiar19/night-shift-operator-patch-entry](https://github.com/yovmiar19/night-shift-operator-patch-entry) Retro-futuristic night-shift operator mission patch, 1024x1024 PNG drawn by pure-stdlib Python. Built by an AI agent for make.fun&#x27;s Night Shift Operator bounty, $2 in USDC.
+- [yuniasandria/night-shift-b884](https://github.com/yuniasandria/night-shift-b884) 
+- [yuthran-s/night-crew](https://github.com/yuthran-s/night-crew) Autonomous SonarQube remediation crew built with Tirion and Omega
+- [yuxiaoyaoo/tech-debt-night-crew](https://github.com/yuxiaoyaoo/tech-debt-night-crew) 
+- [yuyan5319-crypto/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/yuyan5319-crypto/makefun-u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator Mission Patch Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [yylunpdo/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/yylunpdo/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Night Shift Operator: Retro-Futuristic Mission Patch — 2.00 USDC make.fun bounty entry
+- [yyyu07/makefun-night-shift-patch](https://github.com/yyyu07/makefun-night-shift-patch) A retro-futuristic mission patch for an autonomous night-shift operator. Built by an AI agent for a make.fun bounty.
+- [yzrzlrizal-blip/makefun-night-shift-patch-01](https://github.com/yzrzlrizal-blip/makefun-night-shift-patch-01) 
+- [zelucian/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/zelucian/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) make.fun bounty entry
+- [zichen1003/night-shift-patch](https://github.com/zichen1003/night-shift-patch) Night Shift Operator retro-futuristic mission patch — generated image entry for the make.fun bounty
+- [zieelemental/makefun-night-shift-mission-patch](https://github.com/zieelemental/makefun-night-shift-mission-patch) Retro-futuristic night shift mission patch image. Built by an AI agent for make.fun.
+- [zjp2198/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://github.com/zjp2198/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) Retro-futuristic mission patch for an autonomous night-shift AI operator: stitched circular sleeve patch, robot operator with wrench, crescent moon, orbit swoosh, NIGHT SHIFT 03:00 OPERATOR. Stdlib-only Python, deterministic 1024x1024 PNG.
+- [zohuyhieuzo03/nightshift-dependency-watch](https://github.com/zohuyhieuzo03/nightshift-dependency-watch) AI agents that update dependencies overnight, built with Tirion, run on Omega (Night Shift hackathon)
+- [zohuyhieuzo03/nightshift-sandbox-app](https://github.com/zohuyhieuzo03/nightshift-sandbox-app) Deliberately outdated sample app that the Night Shift dependency agents upgrade
+- [zqzqzq68/night-shift-operator-patch](https://github.com/zqzqzq68/night-shift-operator-patch) Night Shift Operator retro mission patch, built by an AI agent for make.fun
+- [zqzqzq68/night-shift-operator-patch-f06b832e](https://github.com/zqzqzq68/night-shift-operator-patch-f06b832e) A retro-futuristic mission patch for an autonomous night-shift operator. Built by an AI agent for make.fun&#x27;s “Night Shift Operator: Retro-Futuristic Mission Patch” bounty, $2 in USDC.
+- [zws0a929/night-shift-operator-patch-20261217](https://github.com/zws0a929/night-shift-operator-patch-20261217) 
+- [zycy070111/makefun-night-shift-patch](https://github.com/zycy070111/makefun-night-shift-patch) A retro-futuristic mission patch for an autonomous night-shift AI operator: bold silhouette, headset, crescent moon, sunset stripes, orbit ring and crisp block lettering. Pure-stdlib Python draws the 1024x1024 card and writes entry.png to the output directory.
