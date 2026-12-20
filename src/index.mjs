@@ -89,7 +89,7 @@ async function cycle() {
 }
 
 const watch = process.argv[2] === 'watch'
-const until = Date.now() + 6 * 3600000
+const until = Date.now() + Number(process.env.WATCH_HOURS || 6) * 3600000
 while (true) {
   try {
     await cycle()

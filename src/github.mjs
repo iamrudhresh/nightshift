@@ -1,7 +1,11 @@
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
 
-const run = promisify(execFile)
+const exec = promisify(execFile)
+
+// Injection point so tests can replace the gh transport.
+export const transport = { run: exec }
+const run = (...args) => transport.run(...args)
 
 export async function api(path) {
   const { stdout } = await run('gh', ['api', path], {

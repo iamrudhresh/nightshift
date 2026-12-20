@@ -23,8 +23,31 @@ The workflow samples ten recently updated open PRs, up to 100 check runs per com
 
 Restart npm start from the same checkout after interruption. Omega checkpoints and per-PR results live under .state/ by repository. The active batch loads completed records from disk. Interrupted reads may repeat. The runner can warn about a missing tool journal. It performs no remote writes. Inspect runs/collection.jsonl for timestamps, pinned commits, progress and resume events. A new watch invocation starts a new time window.
 
+## Test, quality gate and CI
+
+~~~sh
+npm test              # unit tests
+npm run test:coverage # writes coverage/lcov.info for SonarQube Cloud
+~~~
+
+GitHub Actions (.github/workflows/ci.yml) runs the tests with coverage and then the SonarQube Cloud scan on every push to main and every pull request. It needs a repository secret named SONAR_TOKEN. src/index.mjs, the entry point that wires the Omega workflow, is excluded from coverage in sonar-project.properties because it starts the loop on import. The collection and correlation logic is covered by tests.
+
+## Unattended run and pull-the-plug test
+
+1. Copy .env.example to .env, authenticate gh, then run scripts/long-run.sh. It records a long-run-start line and runs npm run watch for 6.5 hours (WATCH_HOURS overrides this). Do not type into the session while it runs.
+2. The log is runs/collection.jsonl. A separate interruption test is recorded in the same file: kill the process mid-cycle (taskkill or kill -9), start npm run watch again from the same checkout, and look for a resume event followed by complete.
+3. Commit runs/collection.jsonl and runs/morning.md after the run. runs/smoke-2026-12-19.jsonl is a short development check, not the qualifying run.
+
 ## Competition status
 
-Codex assisted with research and implemented this collection workflow. It uses Omega tool steps. The planned Tirion-built AI agents, repair verification and qualifying unattended agent run remain outstanding. Collection logs alone do not demonstrate those requirements.
+AI tools used besides Tirion: OpenAI Codex (research and the initial collection workflow) and Claude Code (unit tests, CI and SonarQube configuration, documentation). The investigator and reviewer agents, built with Tirion, and the qualifying six-hour log are tracked in the submission checklist below and are not claimed until they exist.
+
+- [x] Public repository, MIT license, README
+- [x] Unit tests and CI workflow
+- [ ] SONAR_TOKEN secret added and gate passing on main
+- [ ] Tirion-built agents running on Omega
+- [ ] Six-hour unattended log committed
+- [ ] Pull-the-plug recovery recorded
+- [ ] Demo video
 
 [Proposal](research/PROPOSAL.md) · [Event](https://www.wemakedevs.org/hackathons/nightshift) · [SonarQube Cloud](https://sonarcloud.io/dashboard?id=iamrudhresh_nightshift) · [MIT license](LICENSE)
