@@ -7,7 +7,8 @@
     "start": "node src/index.mjs",
     "watch": "node src/index.mjs watch",
     "tick": "node src/index.mjs tick",
-    "test": "node --test"
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info"
   },
   "license": "MIT",
   "dependencies": {
