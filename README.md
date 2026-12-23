@@ -27,10 +27,10 @@ Restart npm start from the same checkout after interruption. Omega checkpoints a
 
 ~~~sh
 npm test              # unit tests
-npm run test:coverage # writes coverage/lcov.info for SonarQube Cloud
+npm run test:coverage # test coverage, written to coverage/lcov.info
 ~~~
 
-GitHub Actions (.github/workflows/ci.yml) runs the tests with coverage and then the SonarQube Cloud scan on every push to main and every pull request. It needs a repository secret named SONAR_TOKEN. src/index.mjs, the entry point that wires the Omega workflow, is excluded from coverage in sonar-project.properties because it starts the loop on import. The collection and correlation logic is covered by tests.
+GitHub Actions (.github/workflows/ci.yml) runs the tests on every push to main and every pull request. SonarQube Cloud analyses the repository with Automatic Analysis, which supplies the quality gate. Automatic Analysis does not import test coverage, so coverage is checked locally with npm run test:coverage.
 
 ## Unattended run and pull-the-plug test
 
@@ -44,7 +44,7 @@ AI tools used besides Tirion: OpenAI Codex (research and the initial collection 
 
 - [x] Public repository, MIT license, README
 - [x] Unit tests and CI workflow
-- [ ] SONAR_TOKEN secret added and gate passing on main
+- [x] SonarQube Cloud quality gate passing on main
 - [ ] Tirion-built agents running on Omega
 - [ ] Six-hour unattended log committed
 - [ ] Pull-the-plug recovery recorded
