@@ -3,32 +3,49 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pull requests blocked by the same failing check as their base branch.">
-  <title>Night Shift · Morning review</title>
+  <meta name="description" content="See which failing checks on your pull request already fail on its base branch.">
+  <title>Night Shift: is that failure yours?</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <nav aria-label="Project">
+    <span class="brand">Night Shift</span>
+    <a href="https://github.com/iamrudhresh/nightshift">Source</a>
+    <a href="https://github.com/iamrudhresh/nightshift/blob/main/runs/collection.jsonl">Run log</a>
+    <a href="https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift">Code quality</a>
+  </nav>
   <main>
     <header>
-      <p class="eyebrow">Night Shift · morning review</p>
-      <h1>Which failures are not your fault?</h1>
-      <p>Pull requests failing the same check, file and line as their base branch.
-         Each is a candidate: reproduce it before changing code.</p>
+      <h1 id="headline">Loading the latest review…</h1>
+      <p id="summary">A failing check is not always your pull request's fault.</p>
     </header>
-    <dl id="stats"></dl>
-    <h2>Investigate first</h2>
-    <ol id="findings"><li>Loading the latest report…</li></ol>
-    <h2>What this run does not show</h2>
-    <ul>
-      <li id="caveat">Loading…</li>
-      <li>Collection is read-only and never runs contributor code.</li>
-      <li>This is a tool-step workflow on Omega. No language model agents and no automatic repairs.</li>
-    </ul>
-    <footer>
-      <a href="https://github.com/iamrudhresh/nightshift">Source</a>
-      <a href="https://github.com/iamrudhresh/nightshift/blob/main/runs/collection.jsonl">Run log</a>
-      <a href="https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift">SonarQube Cloud</a>
-    </footer>
+
+    <section aria-labelledby="board-title">
+      <div class="board-head">
+        <h2 id="board-title">Failing on the base branch too</h2>
+        <div id="filter" role="group" aria-label="Show one pull request"></div>
+      </div>
+      <p class="hint">Each row is one failing line. Select a mark to open that check on GitHub.
+        A match is a strong lead, so reproduce it before changing code.</p>
+      <div class="scroll"><table id="board"></table></div>
+    </section>
+
+    <section aria-labelledby="run-title">
+      <h2 id="run-title">About this run</h2>
+      <dl id="run"></dl>
+    </section>
+
+    <section aria-labelledby="limits-title">
+      <h2 id="limits-title">What this does not tell you</h2>
+      <ul>
+        <li id="caveat">Loading…</li>
+        <li>An empty cell means no match was seen. It does not mean the check passed.</li>
+        <li>Collection is read-only and never runs contributor code.</li>
+        <li>No language model agents and no automatic fixes. This is a workflow of tool steps on Omega.</li>
+      </ul>
+    </section>
   </main>
   <script src="app.js" type="module"></script>
 </body>

@@ -1,12 +1,12 @@
 {
  "repo": "future-agi/omega",
  "first": "2026-12-23T15:31:48.015Z",
- "last": "2026-12-23T15:33:50.177Z",
- "cycles": 1,
+ "last": "2026-12-23T15:50:24.193Z",
+ "cycles": 2,
  "errors": 0,
  "inspected": 10,
  "incomplete": 6,
- "unmatched": 89,
+ "unmatched": 73,
  "shared": [
   {
    "name": "workspace-tests (cli)",
