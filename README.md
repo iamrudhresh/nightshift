@@ -6,7 +6,7 @@
 
 Find the pull requests that are failing for a reason that is not their fault: the same check, file and line already fail on their base branch.
 
-**[Demo video](https://youtu.be/oIrw5GHRc3o)** · **[Demo video](https://youtu.be/oIrw5GHRc3o)** · **[Live morning review](https://nightshift-review-two.vercel.app)** · [Full report](runs/morning.md) · [Run log](runs/collection.jsonl) · [SonarQube Cloud](https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift)
+**[Demo video](https://youtu.be/oIrw5GHRc3o)** · **[Live morning review](https://nightshift-review-two.vercel.app)** · [Full report](runs/morning.md) · [Run log](runs/collection.jsonl) · [SonarQube Cloud](https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift)
 
 ## What it found
 
