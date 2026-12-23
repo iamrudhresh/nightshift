@@ -1,53 +1,68 @@
-﻿# Night Shift · Shared CI failures
+# Night Shift · Shared CI failures
 
-Find pull requests blocked by the same failing check on their target branch. The morning review links reviewers to the original checks so they can investigate one possible upstream defect before assigning duplicate work.
+[![CI](https://github.com/iamrudhresh/nightshift/actions/workflows/ci.yml/badge.svg)](https://github.com/iamrudhresh/nightshift/actions/workflows/ci.yml)
+[![Quality gate](https://sonarcloud.io/api/project_badges/measure?project=iamrudhresh_nightshift&metric=alert_status)](https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-## Run
+Find the pull requests that are failing for a reason that is not their fault: the same check, file and line already fail on their base branch.
 
-Install Node.js 22.18 or newer and the GitHub CLI. Authenticate gh with read access to the target repository, checks and Actions logs. From the repository root run the following commands.
+**[Live morning review](https://nightshift-review-two.vercel.app)** · [Full report](runs/morning.md) · [Run log](runs/collection.jsonl) · [SonarQube Cloud](https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift)
+
+## What it found
+
+On 23 December 2026, against ten open pull requests on `future-agi/omega`, the collector reported eight shared failure candidates across pull requests #368, #839 and #824, each also failing on the base branch. A candidate is not a proven cause: reproduce it before changing code.
+
+## How it works
+
+~~~mermaid
+flowchart LR
+  A[Open pull requests] --> B[collect_checks<br/>head and base check runs]
+  B --> C[review_checks<br/>fingerprint and match]
+  C --> D[runs/morning.md]
+  D --> E[Static page on Vercel]
+  B <-.-> S[(.state checkpoints)]
+~~~
+
+Two Omega tool steps run in a checkpointed workflow. A failure matches when the base commit, check application, check name, file, line and diagnostic are all equal. Generic "exit code 1" messages are never matched. The `docs-outputs` adapter also reads Markdown output mismatches from Actions logs.
+
+It is read-only: it calls the GitHub API through `gh`, performs no remote writes and never runs contributor code.
+
+## Run it
+
+Needs Node.js 22.18 or newer and an authenticated GitHub CLI.
 
 ~~~sh
 npm ci
-npm start
+npm start            # one cycle
+npm run watch        # repeats every 15 minutes (WATCH_HOURS, default 6)
+npm run build:site   # refresh web/data.json for the page
 ~~~
 
-The default target is future-agi/omega. To choose a repository, copy .env.example to .env and set TARGET_REPO to owner/repository. Run one process per checkout. Use npm run watch for approximately six hours of collection with fifteen minutes between cycles.
+The default target is `future-agi/omega`. To change it, copy `.env.example` to `.env` and set `TARGET_REPO=owner/repository`. Run one process per checkout.
 
-## Reading the results
+## Pull the plug
 
-Open runs/morning.md. Each group links to a failing base check and one or more PR checks. Match candidates share the base commit, check application, check name, file, line and diagnostic. Generic exits are excluded from matching. The docs-outputs adapter also reads Markdown output mismatches from accessible GitHub Actions logs. A match needs reproduction before assigning a cause.
+Kill the process mid-cycle, then start the same command from the same checkout. The active batch and Omega checkpoint are loaded from `.state/`, finished pull requests are not fetched again, and `runs/collection.jsonl` records a `resume` event. Reads that were interrupted may repeat, and Omega warns that it has no durable tool journal. That is safe here because every step only reads.
 
-The workflow samples ten recently updated open PRs, up to 100 check runs per commit, five failed jobs per commit and 30 annotations per job. It excludes changed or closed PRs at review time. Missing annotations, unavailable logs and checks on synthetic merge commits can hide failures. This is a read-only collector. It does not execute contributor code.
-
-## Resume
-
-Restart npm start from the same checkout after interruption. Omega checkpoints and per-PR results live under .state/ by repository. The active batch loads completed records from disk. Interrupted reads may repeat. The runner can warn about a missing tool journal. It performs no remote writes. Inspect runs/collection.jsonl for timestamps, pinned commits, progress and resume events. A new watch invocation starts a new time window.
-
-## Test, quality gate and CI
+## Tests and quality gate
 
 ~~~sh
-npm test              # unit tests
-npm run test:coverage # test coverage, written to coverage/lcov.info
+npm test
+npm run test:coverage
 ~~~
 
-GitHub Actions (.github/workflows/ci.yml) runs the tests on every push to main and every pull request. SonarQube Cloud analyses the repository with Automatic Analysis, which supplies the quality gate. Automatic Analysis does not import test coverage, so coverage is checked locally with npm run test:coverage.
+GitHub Actions runs the tests on pushes to `main` and on pull requests. SonarQube Cloud Automatic Analysis supplies the quality gate. It does not import coverage, so coverage is measured locally.
 
-## Unattended run and pull-the-plug test
+## Limits
 
-1. Copy .env.example to .env, authenticate gh, then run scripts/long-run.sh. It records a long-run-start line and runs npm run watch for 6.5 hours (WATCH_HOURS overrides this). Do not type into the session while it runs.
-2. The log is runs/collection.jsonl. A separate interruption test is recorded in the same file: kill the process mid-cycle (taskkill or kill -9), start npm run watch again from the same checkout, and look for a resume event followed by complete.
-3. Commit runs/collection.jsonl and runs/morning.md after the run. runs/smoke-2026-12-19.jsonl is a short development check, not the qualifying run.
+- Samples ten recently updated open pull requests, 100 check runs per commit, five failed jobs per commit and 30 annotations per job.
+- Missing annotations, unavailable logs and checks on synthetic merge commits can hide failures.
+- There are no language model agents and no automatic repairs. The planned investigator and reviewer agents were not built.
+- The committed run log is shorter than the six hours the hackathon asks for.
+- `runs/smoke-2026-12-19.jsonl` is an earlier development check.
 
-## Competition status
+## Tools used
 
-AI tools used besides Tirion: OpenAI Codex (research and the initial collection workflow) and Claude Code (unit tests, CI and SonarQube configuration, documentation). The investigator and reviewer agents, built with Tirion, and the qualifying six-hour log are tracked in the submission checklist below and are not claimed until they exist.
+Omega (workflow runtime) and SonarQube Cloud. AI assistance: OpenAI Codex (research and the initial collector) and Claude Code (tests, CI and SonarQube setup, documentation and the report page).
 
-- [x] Public repository, MIT license, README
-- [x] Unit tests and CI workflow
-- [x] SonarQube Cloud quality gate passing on main
-- [ ] Tirion-built agents running on Omega
-- [ ] Six-hour unattended log committed
-- [ ] Pull-the-plug recovery recorded
-- [ ] Demo video
-
-[Proposal](research/PROPOSAL.md) · [Event](https://www.wemakedevs.org/hackathons/nightshift) · [SonarQube Cloud](https://sonarcloud.io/dashboard?id=iamrudhresh_nightshift) · [MIT license](LICENSE)
+Built for the WeMakeDevs [Night Shift](https://www.wemakedevs.org/hackathons/nightshift) hackathon. [Proposal](research/PROPOSAL.md) · [MIT license](LICENSE)

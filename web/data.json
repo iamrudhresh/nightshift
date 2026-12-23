@@ -1,0 +1,160 @@
+{
+ "repo": "future-agi/omega",
+ "first": "2026-12-23T15:31:48.015Z",
+ "last": "2026-12-23T15:33:50.177Z",
+ "cycles": 1,
+ "errors": 0,
+ "inspected": 10,
+ "incomplete": 6,
+ "unmatched": 89,
+ "shared": [
+  {
+   "name": "workspace-tests (cli)",
+   "file": "packages/cli/src/code-worker-provider-setup.test.ts",
+   "line": 947,
+   "baseCheck": "https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499461",
+   "affected": [
+    {
+     "number": 368,
+     "check": "https://github.com/future-agi/omega/actions/runs/51218748725/job/158203247186"
+    },
+    {
+     "number": 839,
+     "check": "https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367481"
+    },
+    {
+     "number": 824,
+     "check": "https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278697"
+    }
+   ]
+  },
+  {
+   "name": "docs-outputs",
+   "file": "docs/public-docs/chat/index.md",
+   "line": 313,
+   "baseCheck": "https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499176",
+   "affected": [
+    {
+     "number": 368,
+     "check": "https://github.com/future-agi/omega/actions/runs/51218748725/job/158203246707"
+    },
+    {
+     "number": 839,
+     "check": "https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367461"
+    },
+    {
+     "number": 824,
+     "check": "https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278449"
+    }
+   ]
+  },
+  {
+   "name": "docs-outputs",
+   "file": "docs/public-docs/chat/setup-and-login.md",
+   "line": 56,
+   "baseCheck": "https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499176",
+   "affected": [
+    {
+     "number": 368,
+     "check": "https://github.com/future-agi/omega/actions/runs/51218748725/job/158203246707"
+    },
+    {
+     "number": 839,
+     "check": "https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367461"
+    },
+    {
+     "number": 824,
+     "check": "https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278449"
+    }
+   ]
+  },
+  {
+   "name": "docs-outputs",
+   "file": "docs/public-docs/deploy/docker-image.md",
+   "line": 27,
+   "baseCheck": "https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499176",
+   "affected": [
+    {
+     "number": 368,
+     "check": "https://github.com/future-agi/omega/actions/runs/51218748725/job/158203246707"
+    },
+    {
+     "number": 839,
+     "check": "https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367461"
+    },
+    {
+     "number": 824,
+     "check": "https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278449"
+    }
+   ]
+  },
+  {
+   "name": "docs-outputs",
+   "file": "docs/public-docs/help/troubleshooting/models-and-keys.md",
+   "line": 326,
+   "baseCheck": "https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499176",
+   "affected": [
+    {
+     "number": 368,
+     "check": "https://github.com/future-agi/omega/actions/runs/51218748725/job/158203246707"
+    },
+    {
+     "number": 839,
+     "check": "https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367461"
+    },
+    {
+     "number": 824,
+     "check": "https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278449"
+    }
+   ]
+  },
+  {
+   "name": "workspace-tests (cli)",
+   "file": "packages/cli/src/completions-command.test.ts",
+   "line": 168,
+   "baseCheck": "https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499461",
+   "affected": [
+    {
+     "number": 368,
+     "check": "https://github.com/future-agi/omega/actions/runs/51218748725/job/158203247186"
+    },
+    {
+     "number": 839,
+     "check": "https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367481"
+    }
+   ]
+  },
+  {
+   "name": "workspace-tests (cli)",
+   "file": "packages/cli/src/code-worker-refusal-names.test.ts",
+   "line": 297,
+   "baseCheck": "https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499461",
+   "affected": [
+    {
+     "number": 839,
+     "check": "https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367481"
+    },
+    {
+     "number": 824,
+     "check": "https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278697"
+    }
+   ]
+  },
+  {
+   "name": "workspace-tests (cli)",
+   "file": "packages/cli/src/code-worker-equals-form.test.ts",
+   "line": 402,
+   "baseCheck": "https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499461",
+   "affected": [
+    {
+     "number": 839,
+     "check": "https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367481"
+    },
+    {
+     "number": 824,
+     "check": "https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278697"
+    }
+   ]
+  }
+ ]
+}
