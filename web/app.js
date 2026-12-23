@@ -18,8 +18,10 @@ function mark(href, label, className) {
 function headerRow(pulls) {
   const row = element('tr')
   row.append(element('th', 'Failing line'), element('th', 'Base', 'base'))
+  for (const cell of row.children) cell.scope = 'col'
   for (const number of pulls) {
     const cell = element('th', '#' + number)
+    cell.scope = 'col'
     cell.dataset.pull = number
     row.append(cell)
   }

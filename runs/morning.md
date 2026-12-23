@@ -13,6 +13,9 @@ Identical annotations suggest a common cause. Reproduce before making changes.
 - [Also on base](https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499461) · workspace-tests  cli  · packages/cli/src/completions-command.test.ts:168 [#368](https://github.com/future-agi/omega/actions/runs/51218748725/job/158203247186), [#839](https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367481)
 - [Also on base](https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499461) · workspace-tests  cli  · packages/cli/src/code-worker-refusal-names.test.ts:297 [#839](https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367481), [#824](https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278697)
 - [Also on base](https://github.com/future-agi/omega/actions/runs/51065812085/job/157673499461) · workspace-tests  cli  · packages/cli/src/code-worker-equals-form.test.ts:402 [#839](https://github.com/future-agi/omega/actions/runs/51292595550/job/158447367481), [#824](https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278697)
+- No confirmed base match · cli-bundle-update · .github:2381 [#848](https://github.com/future-agi/omega/actions/runs/51369864662/job/158711617706)
+- No confirmed base match · verify · .github:66 [#848](https://github.com/future-agi/omega/actions/runs/51369864662/job/158711617007)
+- No confirmed base match · docker-smoke · .github:187 [#848](https://github.com/future-agi/omega/actions/runs/51369864677/job/158711615261)
 - No confirmed base match · workspace-tests  core-2  · .github:2074 [#844](https://github.com/future-agi/omega/actions/runs/51337641714/job/158602295650)
 - No confirmed base match · workspace-tests  core-2  · packages/core/src/tool-media-window.test.ts:163 [#844](https://github.com/future-agi/omega/actions/runs/51337641714/job/158602295650)
 - No confirmed base match · workspace-tests  cli-5  · .github:1574 [#844](https://github.com/future-agi/omega/actions/runs/51337641714/job/158602295647)
@@ -83,30 +86,12 @@ Identical annotations suggest a common cause. Reproduce before making changes.
 - No confirmed base match · docs-outputs · docs/public-docs/chat/setup-and-login.md:549 [#824](https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278449)
 - No confirmed base match · verify · .github:1796 [#824](https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278374)
 - No confirmed base match · docs-examples · .github:3104 [#824](https://github.com/future-agi/omega/actions/runs/51281214215/job/158409278281)
-- No confirmed base match · CodeQL · packages/core/src/cloudflare-embedder.ts:82 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/core/src/chat-completions-reasoning.ts:173 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/core/src/builder.ts:2512 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/core/src/builder.ts:2489 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/core/src/bedrock-embedder.ts:240 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/core/src/attached-tool-entry-points.test.ts:612 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/cli/src/web-display-security.test.ts:38 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/cli/src/web-command.test.ts:176 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/cli/src/society/final-answer.ts:84 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/cli/src/society/candidate-reconciliation.ts:78 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/cli/src/personal-service.ts:366 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/cli/src/chat/task-tree-tool.ts:135 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/core/src/models.ts:10023 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · CodeQL · packages/core/src/models.ts:7330 [#820](https://github.com/future-agi/omega/runs/158437074655)
-- No confirmed base match · docs-outputs · docs/public-docs/chat/index.md:313 [#820](https://github.com/future-agi/omega/actions/runs/51265232149/job/158356623880)
-- No confirmed base match · docs-outputs · docs/public-docs/chat/setup-and-login.md:107 [#820](https://github.com/future-agi/omega/actions/runs/51265232149/job/158356623880)
-- No confirmed base match · workspace-tests  cli  · .github:14877 [#820](https://github.com/future-agi/omega/actions/runs/51265232149/job/158356623873)
-- No confirmed base match · docs-examples · .github:3088 [#820](https://github.com/future-agi/omega/actions/runs/51265232149/job/158356623865)
-- No confirmed base match · OSV-Scanner over every lockfile · .github:9 [#820](https://github.com/future-agi/omega/actions/runs/51265232197/job/158356623246)
 
 ## Coverage
 
 Only GitHub check runs on the pinned commits are included.
 
+- [#848](https://github.com/future-agi/omega/pull/848) 270a2ec3 · 71 checks · incomplete
 - [#847](https://github.com/future-agi/omega/pull/847) df7c5ddf · 0 checks · incomplete
 - [#844](https://github.com/future-agi/omega/pull/844) 3d21a24c · 73 checks
 - [#826](https://github.com/future-agi/omega/pull/826) 07dff788 · 71 checks
@@ -116,4 +101,3 @@ Only GitHub check runs on the pinned commits are included.
 - [#841](https://github.com/future-agi/omega/pull/841) 36ab0305 · 73 checks
 - [#839](https://github.com/future-agi/omega/pull/839) f55ab4ac · 39 checks · incomplete
 - [#824](https://github.com/future-agi/omega/pull/824) 6d3b8e73 · 39 checks · incomplete
-- [#820](https://github.com/future-agi/omega/pull/820) 8115424a · 44 checks · incomplete
