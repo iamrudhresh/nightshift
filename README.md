@@ -60,6 +60,7 @@ GitHub Actions runs the tests on pushes to `main` and on pull requests. SonarQub
 - There are no language model agents and no automatic repairs. The planned investigator and reviewer agents were not built.
 - The committed run log is shorter than the six hours the hackathon asks for.
 - `runs/smoke-2026-12-19.jsonl` is an earlier development check.
+- `runs/pull-the-plug.jsonl` is a real kill and restart on 23 December: killed with `kill -9` after three pull requests, then resumed and completed the other seven.
 
 ## Tools used
 
