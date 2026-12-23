@@ -6,7 +6,7 @@
 
 Find the pull requests that are failing for a reason that is not their fault: the same check, file and line already fail on their base branch.
 
-**[Demo video](https://youtu.be/oIrw5GHRc3o)** · **[Live morning review](https://nightshift-review-two.vercel.app)** · [Full report](runs/morning.md) · [Run log](runs/collection.jsonl) · [SonarQube Cloud](https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift)
+**[Demo video](https://youtu.be/oIrw5GHRc3o)** · **[Demo video](https://youtu.be/oIrw5GHRc3o)** · **[Live morning review](https://nightshift-review-two.vercel.app)** · [Full report](runs/morning.md) · [Run log](runs/collection.jsonl) · [SonarQube Cloud](https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift)
 
 ## What it found
 
@@ -58,7 +58,7 @@ GitHub Actions runs the tests on pushes to `main` and on pull requests. SonarQub
 - Samples ten recently updated open pull requests, 100 check runs per commit, five failed jobs per commit and 30 annotations per job.
 - Missing annotations, unavailable logs and checks on synthetic merge commits can hide failures.
 - There are no language model agents and no automatic repairs. The planned investigator and reviewer agents were not built.
-- The committed run log is shorter than the six hours the hackathon asks for.
+- The committed run log covers 52 minutes (4 cycles, no errors) on 23 December, not the six hours the hackathon asks for.
 - `runs/smoke-2026-12-19.jsonl` is an earlier development check.
 - `runs/pull-the-plug.jsonl` is a real kill and restart on 23 December: killed with `kill -9` after three pull requests, then resumed and completed the other seven.
 
