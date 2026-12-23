@@ -1,16 +1,63 @@
-:root { color-scheme: light dark; --line: #8884; --accent: #d9822b; }
-body { margin: 0; font: 16px/1.55 system-ui, sans-serif; }
-main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
-.eyebrow { color: var(--accent); font-weight: 600; margin: 0; }
-h1 { font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.15; margin: .3rem 0 .8rem; }
-h2 { margin-top: 2.5rem; font-size: 1.2rem; }
-dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .75rem; }
-dl div { border: 1px solid var(--line); border-radius: .5rem; padding: .7rem .9rem; }
-dt { font-size: .8rem; opacity: .75; }
-dd { margin: 0; font-size: 1.35rem; font-weight: 600; overflow-wrap: anywhere; }
-ol { padding-left: 1.25rem; }
-ol li { padding: .8rem 0; border-bottom: 1px solid var(--line); }
-ol strong { display: block; }
-code { overflow-wrap: anywhere; }
-li p { margin: .3rem 0 0; display: flex; flex-wrap: wrap; gap: .9rem; }
-footer { margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 1.25rem; }
+:root {
+  color-scheme: light dark;
+  --page: #f4f6f8;
+  --panel: #ffffff;
+  --ink: #16212c;
+  --muted: #52616f;
+  --rule: #d5dce3;
+  --base: #a85508;
+  --base-wash: #fbefdf;
+  --fail: #c0362c;
+  --link: #1d5fa8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #131a21;
+    --panel: #1b242d;
+    --ink: #e8edf2;
+    --muted: #9fadba;
+    --rule: #33414e;
+    --base: #f0a44b;
+    --base-wash: #33291c;
+    --fail: #f2766b;
+    --link: #86bdf5;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.55 'Schibsted Grotesk', system-ui, sans-serif; }
+nav, main { max-width: 60rem; margin: 0 auto; padding-inline: 1.25rem; }
+nav { display: flex; flex-wrap: wrap; gap: 1.25rem; padding-block: 1.1rem; font-size: .9rem; }
+.brand { font-weight: 800; margin-right: auto; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+header { padding-block: 2.5rem 2rem; }
+h1 { max-width: 21ch; margin: 0 0 1rem; font-size: clamp(2rem, 6vw, 3.4rem); font-weight: 800; line-height: 1.08; letter-spacing: -.025em; text-wrap: balance; }
+h2 { margin: 0; font-size: 1.3rem; letter-spacing: -.01em; }
+#summary, .hint { color: var(--muted); max-width: 65ch; margin: 0; }
+section { padding-block: 1.75rem; }
+.board-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .5rem; }
+#filter { display: flex; flex-wrap: wrap; gap: .4rem; }
+button { font: inherit; font-size: .9rem; padding: .3rem .8rem; border: 1px solid var(--rule); border-radius: 99px; background: var(--panel); color: var(--ink); cursor: pointer; }
+button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--page); }
+.scroll { overflow-x: auto; margin-top: 1rem; background: var(--panel); border: 1px solid var(--rule); border-radius: .6rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .6rem .5rem; border-bottom: 1px solid var(--rule); text-align: center; }
+thead th { font-size: .9rem; }
+th:first-child { text-align: left; padding-left: 1rem; }
+.base { background: var(--base-wash); }
+thead .base { color: var(--base); }
+.check-row th { color: var(--muted); font-size: .9rem; font-weight: 500; padding-top: 1.1rem; }
+.where { font-weight: 500; }
+.file { display: block; overflow-wrap: anywhere; }
+.folder { display: block; color: var(--muted); font-size: .8rem; font-weight: 400; overflow-wrap: anywhere; }
+.picked:not(.base) { background: color-mix(in srgb, var(--link) 12%, transparent); }
+.mark { display: inline-block; width: 1.5rem; height: 1.5rem; border-radius: .3rem; transition: transform .12s; }
+.mark:hover { transform: scale(1.2); }
+.on-base { background: var(--base); }
+.on-pull { background: var(--fail); border-radius: 50%; }
+dl { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 1rem 0 0; }
+dt { color: var(--muted); font-size: .85rem; }
+dd { margin: 0; font-size: 1.25rem; font-weight: 700; }
+ul { max-width: 70ch; padding-left: 1.1rem; }
+@media (max-width: 32rem) { th, td { padding-inline: .25rem; } th:first-child { padding-left: .6rem; } .mark { width: 1.25rem; height: 1.25rem; } }
+@media (prefers-reduced-motion: reduce) { .mark { transition: none; } }
