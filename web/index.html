@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pull requests blocked by the same failing check as their base branch.">
+  <title>Night Shift · Morning review</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Night Shift · morning review</p>
+      <h1>Which failures are not your fault?</h1>
+      <p>Pull requests failing the same check, file and line as their base branch.
+         Each is a candidate: reproduce it before changing code.</p>
+    </header>
+    <dl id="stats"></dl>
+    <h2>Investigate first</h2>
+    <ol id="findings"><li>Loading the latest report…</li></ol>
+    <h2>What this run does not show</h2>
+    <ul>
+      <li id="caveat">Loading…</li>
+      <li>Collection is read-only and never runs contributor code.</li>
+      <li>This is a tool-step workflow on Omega. No language model agents and no automatic repairs.</li>
+    </ul>
+    <footer>
+      <a href="https://github.com/iamrudhresh/nightshift">Source</a>
+      <a href="https://github.com/iamrudhresh/nightshift/blob/main/runs/collection.jsonl">Run log</a>
+      <a href="https://sonarcloud.io/project/overview?id=iamrudhresh_nightshift">SonarQube Cloud</a>
+    </footer>
+  </main>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

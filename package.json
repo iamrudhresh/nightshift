@@ -8,7 +8,8 @@
     "watch": "node src/index.mjs watch",
     "tick": "node src/index.mjs tick",
     "test": "node --test",
-    "test:coverage": "node -e \"require('fs').mkdirSync('coverage',{recursive:true})\" && node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info"
+    "test:coverage": "node -e \"require('fs').mkdirSync('coverage',{recursive:true})\" && node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info",
+    "build:site": "node scripts/build-site.mjs"
   },
   "license": "MIT",
   "dependencies": {

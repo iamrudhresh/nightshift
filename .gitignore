@@ -4,3 +4,5 @@ node_modules/
 coverage/
 .scannerwork/
 research/archive/
+.vercel/
+hs_err_pid*.log
